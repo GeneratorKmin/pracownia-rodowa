@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pracownia Rodowa - historia rodziny jako prezent</title>
+<meta name="claude:search" content="Landing page of a genealogy studio (Pracownia Rodowa in Polish, Stemma House in English) that sells family-history research as a gift: a cloth-bound family book, tree and map. Visitors read two real case studies with archive references and confidence labels, curiosities from old newspapers, three priced packages and a contact form. Calm stone and bottle-green design with a Didone serif, Polish and English.">
+<meta name="description" content="Odnajdujemy przodków w księgach parafialnych i archiwach, a wynik oddajemy jako prezent: oprawioną księgę rodu, drzewo i mapę miejsc. Każdy fakt ze źródłem.">
+<link rel="alternate" hreflang="pl" href="https://pracowniarodowa.pl/">
+<link rel="alternate" hreflang="en" href="https://stemmahouse.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:light-dark(#f5f3ef,#121614);
+  --paper:light-dark(#fbfaf7,#1a1f1c);
+  --ink:light-dark(#1b1d1b,#ece8e0);
+  --soft:light-dark(#55594f,#b3b0a6);
+  --rule:light-dark(#d9d4ca,#2f3631);
+  --cloth:#1f3a2e;
+  --cloth-2:#16291f;
+  --on-cloth:#efe9dc;
+  --on-cloth-soft:#c3c9bd;
+  --brass:#b8955a;
+  --brass-ink:light-dark(#7d6131,#d4b47c);
+  --ok:light-dark(#2c5a3f,#8fc3a0);
+  --mid:light-dark(#6b5a1f,#d8c27a);
+  --low:light-dark(#7a4a24,#e0a77a);
+  --hyp:light-dark(#5a5560,#bdb6c4);
+  --serif:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --w:1240px;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+::selection{background:var(--cloth);color:var(--on-cloth)}
+html[lang=pl] [lang=en],html[lang=en] [lang=pl]{display:none!important}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--brass)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(36px,4.3vw,56px)}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:24px;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.num{font-variant-numeric:tabular-nums lining-nums}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--rule)}
+.bar{display:flex;align-items:center;gap:28px;height:68px}
+.logo{font-family:var(--serif);font-size:22px;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.logo svg{width:26px;height:26px;flex:none}
+nav.links{display:flex;gap:26px;margin-left:auto;font-size:15px}
+nav.links a{text-decoration:none;color:var(--soft)}
+nav.links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--rule);font-size:13px;font-weight:600}
+.lang button{all:unset;cursor:pointer;padding:6px 10px;color:var(--soft)}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lang button:focus-visible{outline:2px solid var(--brass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;font:600 15px/1 var(--sans);text-decoration:none;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--cloth);border-color:var(--cloth);color:var(--on-cloth)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar .btn{min-height:42px;padding:0 18px}
+@media(max-width:980px){nav.links{display:none}.lang{margin-left:auto}}
+@media(max-width:520px){.bar{gap:12px}.bar .btn{display:none}.logo{font-size:19px}}
+
+/* hero */
+.hero{padding:clamp(40px,6vw,84px) 0 clamp(56px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero p.lead{font-size:clamp(18px,1.6vw,20px);color:var(--soft);margin:24px 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.cap{margin-top:28px;font-size:14px;color:var(--soft);display:flex;gap:10px;align-items:center}
+.cap::before{content:"";width:28px;height:1px;background:var(--soft)}
+.still{position:relative;padding-bottom:56px}
+.still .scan{position:relative;width:100%;background:#efe3c3;box-shadow:0 18px 40px -18px rgba(20,24,20,.45),0 2px 6px rgba(20,24,20,.12)}
+.card1{position:absolute;right:6%;bottom:0;width:44%;background:var(--paper);border:1px solid var(--rule);padding:16px 18px;box-shadow:0 14px 30px -18px rgba(20,24,20,.5);font-size:14px;line-height:1.45}
+.card1 b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;margin-bottom:4px}
+.card1 span{color:var(--soft)}
+.credit{margin-top:14px;font-size:13px;color:var(--soft)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.still{margin-top:8px}}
+@media(max-width:520px){.card1{width:56%;padding:12px;font-size:13px}.card1 b{font-size:16px}}
+
+section{padding:clamp(64px,8vw,112px) 0}
+.head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px clamp(24px,5vw,72px);align-items:end;margin-bottom:clamp(36px,5vw,56px)}
+.head p{color:var(--soft);margin:0}
+@media(max-width:860px){.head{grid-template-columns:minmax(0,1fr)}}
+
+/* gift: two moments */
+.moments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink)}
+.moment{padding:32px clamp(0px,3vw,40px) 8px 0}
+.moment+.moment{border-left:1px solid var(--rule);padding-left:clamp(20px,3vw,40px)}
+.moment .when{font-size:15px;color:var(--soft);margin-top:6px}
+.moment ul{list-style:none;margin:22px 0 0;padding:0}
+.moment li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--rule)}
+.moment li svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:1.3;margin-top:2px}
+.moment li b{font-weight:600}
+.moment li span{color:var(--soft);display:block;font-size:15px}
+@media(max-width:760px){.moments{grid-template-columns:minmax(0,1fr)}.moment+.moment{border-left:0;padding-left:0;border-top:1px solid var(--rule);margin-top:24px}}
+
+/* steps */
+.steps{background:var(--paper);border-block:1px solid var(--rule)}
+.track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.step{padding:0 24px 0 0;position:relative}
+.step .dot{width:13px;height:13px;border-radius:50%;background:var(--bg);border:1px solid var(--ink);position:relative;z-index:1;margin-bottom:26px}
+.step.on .dot{background:var(--ink);border-color:var(--ink)}
+.track::before{content:"";position:absolute;left:6px;right:0;top:6px;height:1px;background:var(--rule)}
+.step h3{margin-bottom:4px}
+.step .d{font-size:14px;color:var(--soft);margin-bottom:10px}
+.step p{font-size:15.5px;color:var(--soft)}
+@media(max-width:860px){.track{grid-template-columns:minmax(0,1fr)}.track::before{left:6px;right:auto;top:6px;bottom:6px;width:1px;height:auto}.step{display:grid;grid-template-columns:40px minmax(0,1fr);padding:0 0 24px}.step .dot{margin:4px 0 0}}
+
+/* sample */
+.cases{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--ink);margin-bottom:28px}
+.cases button{all:unset;cursor:pointer;padding:14px 28px 16px 0;margin-right:28px;display:flex;flex-direction:column;gap:2px;border-bottom:3px solid transparent;margin-bottom:-2px;color:var(--soft)}
+.cases button b{font:500 22px/1.2 var(--serif);color:var(--soft)}
+.cases button span{font-size:14px}
+.cases button[aria-selected=true]{border-bottom-color:var(--ink);color:var(--ink)}
+.cases button[aria-selected=true] b{color:var(--ink)}
+.cases button:hover b{color:var(--ink)}
+.cases button:focus-visible{outline:2px solid var(--brass);outline-offset:4px}
+.case .intro{font-size:18px;max-width:70ch;margin-bottom:28px}
+.tree{margin:0 0 36px}
+.tree img{width:100%;background:#efe3c3;border:1px solid var(--rule)}
+.tree figcaption{font-size:13.5px;color:var(--soft);margin-top:10px;max-width:90ch}
+.recs{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink);max-width:880px}
+.rec{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.rec .yr{font-family:var(--serif);font-size:34px;line-height:1}
+.rec .yr small{display:block;font-family:var(--sans);font-size:13px;color:var(--soft);margin-top:8px;font-weight:500}
+.rec h3{font-size:21px;margin-bottom:6px}
+.rec p{font-size:15.5px;color:var(--soft);margin:0 0 10px}
+.src{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--soft)}
+.src code{font:500 13px/1.3 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);overflow-wrap:anywhere}
+.lv{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:12.5px;padding:3px 9px 3px 7px;border:1px solid currentColor}
+.lv::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.lv.p{color:var(--ok)}.lv.a{color:var(--mid)}.lv.n{color:var(--low)}
+.rec.star{background:var(--paper);margin:0 -18px;padding:22px 18px;border:1px solid var(--rule)}
+.rec.gap .yr{color:var(--soft)}
+@media(max-width:520px){.rec{grid-template-columns:minmax(0,1fr);gap:8px}.rec .yr{font-size:28px}.rec .yr small{display:inline;margin-left:10px}.rec.star{margin:0 -12px;padding:20px 12px}.cases button{padding-right:0;margin-right:20px}.cases button b{font-size:19px}}
+
+/* curiosities */
+.curio{background:var(--paper);border-block:1px solid var(--rule)}
+.curio-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);grid-template-areas:"clip kol" "facts kol";gap:40px clamp(32px,5vw,64px)}
+.clip{grid-area:clip;margin:0;border-top:1px solid var(--ink);padding-top:28px}
+.clip img{width:100%;max-width:720px;border:1px solid var(--rule);margin:0 0 16px}
+.clip figcaption{font-size:15px;color:var(--soft);max-width:70ch}
+.kolberg{grid-area:kol;margin:0}
+.kolberg img{border:1px solid var(--rule)}
+.kolberg figcaption{font-size:13px;color:var(--soft);margin-top:10px}
+.facts{grid-area:facts;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.facts li{border-top:1px solid var(--rule);padding-top:18px}
+.facts h3{font-size:20px;margin-bottom:8px}
+.facts p{font-size:15px;color:var(--soft);margin:0 0 10px}
+.facts code{font:500 12.5px/1.4 var(--sans);color:var(--ink);overflow-wrap:anywhere}
+@media(max-width:900px){.curio-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"clip" "facts" "kol"}.facts{grid-template-columns:minmax(0,1fr)}.facts li{padding-bottom:16px}.kolberg{max-width:360px}}
+
+/* packages */
+.pk{background:var(--cloth);color:var(--on-cloth)}
+.pk .head p{color:var(--on-cloth-soft)}
+.pk h2,.pk h3{color:var(--on-cloth)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(239,233,220,.35)}
+.plan{padding:32px clamp(18px,2.4vw,34px) 34px;display:flex;flex-direction:column;border-right:1px solid rgba(239,233,220,.18)}
+.plan:first-child{padding-left:0}
+.plan:last-child{border-right:0;padding-right:0}
+.plan.main{background:var(--cloth-2);box-shadow:0 0 0 1px rgba(239,233,220,.35) inset;padding-left:clamp(18px,2.4vw,34px);padding-right:clamp(18px,2.4vw,34px)}
+.plan h3{font-size:30px;margin-bottom:6px;margin-top:4px}
+.plan .for{color:var(--on-cloth-soft);font-size:15px;margin-bottom:22px;min-height:3.2em}
+.price{font-family:var(--serif);font-size:44px;line-height:1;margin-bottom:6px}
+.price small{font-family:var(--sans);font-size:15px;color:var(--on-cloth-soft);margin-right:6px}
+.time{font-size:14px;color:var(--on-cloth-soft);margin-bottom:22px}
+.plan ul{list-style:none;padding:0;margin:0 0 28px;flex:1}
+.plan li{padding:10px 0 10px 24px;border-top:1px solid rgba(239,233,220,.14);font-size:15.5px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:19px;width:10px;height:1px;background:var(--on-cloth-soft)}
+.plan .btn{background:var(--on-cloth);color:var(--cloth);border-color:var(--on-cloth)}
+.plan .btn:hover{background:var(--on-cloth-soft);border-color:var(--on-cloth-soft);color:#16291f}
+.plan .btn.ghost{background:transparent;color:var(--on-cloth);border-color:rgba(239,233,220,.6)}
+.plan .btn.ghost:hover{background:var(--on-cloth);color:var(--cloth)}
+.fine{font-size:14px;color:var(--on-cloth-soft);margin-top:28px;max-width:80ch}
+.pk ::selection{background:var(--on-cloth);color:var(--cloth)}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}.plan,.plan:first-child,.plan:last-child{padding:28px 0;border-right:0;border-bottom:1px solid rgba(239,233,220,.18)}.plan.main{padding:28px 18px;margin:0}}
+
+/* products */
+.matrix{width:100%;border-collapse:collapse;font-size:15px}
+.matrix th{font:600 14px/1.3 var(--sans);text-align:center;padding:0 10px 14px;border-bottom:1px solid var(--ink);vertical-align:bottom}
+.matrix th:first-child{text-align:left;padding-left:0}
+.matrix td{border-bottom:1px solid var(--rule);padding:14px 10px;text-align:center;vertical-align:middle;font-size:14px;color:var(--soft)}
+.matrix td:first-child{text-align:left;padding-left:0;width:56%}
+.pr{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:center}
+.pr b{display:block;color:var(--ink);font-weight:600;font-size:16px}
+.pr .d{display:block;color:var(--soft);font-size:14px;margin-top:3px}
+.th{all:unset;box-sizing:border-box;display:block;width:120px;height:86px;border:1px solid var(--rule);background:#efe3c3;overflow:hidden;cursor:zoom-in;position:relative}
+.th img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .3s}
+.th:hover img{transform:scale(1.05)}
+.th:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.th.ic{cursor:default;background:var(--paper);display:grid;place-items:center}
+.th.ic svg{width:34px;height:34px;fill:none;stroke:var(--soft);stroke-width:1.2}
+.matrix .ck{width:18px;height:18px;color:var(--ok);vertical-align:-3px}
+.matrix .no{display:inline-block;width:12px;height:1px;background:var(--rule);vertical-align:middle}
+.ml{display:none}
+.lb{border:0;padding:0;max-width:min(1200px,94vw);max-height:92vh;background:var(--paper);box-shadow:0 30px 80px -20px rgba(0,0,0,.6)}
+.lb::backdrop{background:rgba(20,24,20,.72)}
+.lb img{display:block;max-width:100%;max-height:80vh;width:auto;height:auto;margin:0 auto}
+.lb-c{margin:0;padding:14px 20px 18px;font-size:15px;color:var(--soft);max-width:none}
+.lb-x{all:unset;position:absolute;top:10px;right:10px;width:44px;height:44px;display:grid;place-items:center;background:var(--paper);cursor:pointer;border:1px solid var(--rule)}
+.lb-x svg{width:20px;height:20px;stroke:var(--ink);stroke-width:1.6;fill:none}
+.lb-x:focus-visible{outline:2px solid var(--brass)}
+@media(max-width:720px){
+ .matrix thead{display:none}
+ .matrix tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--rule);padding:16px 0}
+ .matrix td{border:0;padding:6px 4px;font-size:13px}
+ .matrix td:first-child{grid-column:1/-1;width:auto;padding-bottom:12px}
+ .ml{display:block;font-size:12px;color:var(--soft);margin-bottom:4px;line-height:1.2}
+ .pr{grid-template-columns:96px minmax(0,1fr);gap:14px}
+ .th{width:96px;height:70px}
+}
+.scroll{overflow-x:auto}
+
+/* workflow */
+.work{background:var(--paper);border-block:1px solid var(--rule)}
+.wflow{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.wf{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,56px);padding:32px 0;border-bottom:1px solid var(--rule)}
+.wf-h{display:flex;gap:18px;align-items:flex-start}
+.wf-n{font:400 46px/0.9 var(--serif);min-width:36px}
+.wf h3{font-size:25px;margin-bottom:6px}
+.wf-w{font-size:14px;color:var(--soft)}
+.wf-b > p{margin:0 0 18px;max-width:70ch}
+.wf-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.wf h4{font:600 13.5px/1.3 var(--sans);margin:0 0 10px;color:var(--ink)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.chips li{font-size:13.5px;border:1px solid var(--rule);background:var(--bg);padding:4px 10px}
+.need{font-size:14.5px;color:var(--soft);margin:0}
+@media(max-width:860px){.wf{grid-template-columns:minmax(0,1fr)}.wf-g{grid-template-columns:minmax(0,1fr)}}
+
+/* sources */
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3vw,48px);border-top:1px solid var(--ink)}
+.sg{padding:24px 0 22px;border-bottom:1px solid var(--rule)}
+.sg h3{font-size:21px;margin-bottom:10px}
+.sg ul{list-style:none;margin:0;padding:0}
+.sg li{font-size:15px;color:var(--soft);padding:4px 0 4px 16px;position:relative;line-height:1.45}
+.sg li::before{content:"";position:absolute;left:0;top:13px;width:8px;height:1px;background:var(--soft)}
+.snote{font-size:14.5px;color:var(--soft);margin-top:24px;max-width:80ch}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* method */
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px);border-top:1px solid var(--ink)}
+.rule{padding:28px 0;border-bottom:1px solid var(--rule)}
+.rule h3{margin-bottom:10px}
+.rule p{color:var(--soft);font-size:16px;margin:0}
+.scale{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.lv.h{color:var(--hyp)}
+@media(max-width:760px){.rules{grid-template-columns:minmax(0,1fr)}}
+
+/* capacity band */
+.cap-band{padding:clamp(48px,6vw,80px) 0;border-block:1px solid var(--rule);background:var(--paper)}
+.cap-band .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(24px,4vw,56px);align-items:center}
+.big{font-family:var(--serif);font-size:clamp(72px,10vw,128px);line-height:.9}
+.cap-band p{margin:0;color:var(--soft)}
+.cap-band b{color:var(--ink);font-weight:600}
+@media(max-width:760px){.cap-band .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,5vw,72px)}
+details{border-top:1px solid var(--rule)}
+details:last-child{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-family:var(--serif);font-size:21px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:30px;width:12px;height:12px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);transform:rotate(45deg);transition:transform .25s}
+details[open] summary::after{transform:rotate(225deg);top:34px}
+details p{color:var(--soft);padding-right:40px}
+@media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact{background:var(--cloth);color:var(--on-cloth)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px)}
+.contact h2{color:var(--on-cloth)}
+.contact .intro p{color:var(--on-cloth-soft);margin-top:20px}
+.contact .intro ul{list-style:none;padding:0;margin:28px 0 0;font-size:15.5px}
+.contact .intro li{padding:10px 0;border-top:1px solid rgba(239,233,220,.18);color:var(--on-cloth-soft)}
+.contact .intro li b{color:var(--on-cloth);font-weight:600}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px;background:var(--paper);color:var(--ink);padding:clamp(22px,3vw,40px)}
+.f{display:flex;flex-direction:column;gap:7px}
+.f.full{grid-column:1/-1}
+label{font-size:14px;font-weight:600}
+label .opt{font-weight:400;color:var(--soft)}
+input,select,textarea{font:16px/1.4 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:0;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+select{appearance:none;padding-right:40px;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231b1d1b'/%3E%3C/svg%3E") no-repeat right 16px center}
+input[type=date]::-webkit-calendar-picker-indicator{opacity:.55;cursor:pointer}
+html{scrollbar-color:var(--rule) var(--bg)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brass);outline-offset:0;border-color:transparent}
+input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{border-color:var(--low)}
+.chk{grid-column:1/-1;display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;align-items:start;font-size:14px;color:var(--soft)}
+.chk input{min-height:0;width:20px;height:20px;margin:2px 0 0;accent-color:var(--cloth)}
+.hp{position:absolute;left:-9999px}
+.send{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.send .btn[disabled]{opacity:.6;cursor:progress}
+.msg{font-size:15px}
+.msg.err{color:var(--low)}
+.done{grid-column:1/-1;padding:24px 0}
+.done h3{margin-bottom:10px}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--cloth-2);color:var(--on-cloth-soft);font-size:14px;padding:40px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+footer .logo{color:var(--on-cloth)}
+footer .priv{display:block;margin-top:28px}
+footer .priv h2{font-size:20px;color:var(--on-cloth);margin-bottom:10px;padding-top:24px;border-top:1px solid rgba(239,233,220,.14)}
+footer .priv p{max-width:90ch;margin:0 0 10px}
+.todo{background:#f3d36b;color:#1b1d1b;padding:1px 6px;font-weight:600}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><rect x=".5" y=".5" width="25" height="25" fill="none" stroke="currentColor"/><path d="M13 20V9M13 13l-5-4M13 13l5-4M8 9V6M18 9V6" stroke="#b8955a" stroke-width="1.2" fill="none"/></svg>
+      <span lang="pl">Pracownia Rodowa</span><span lang="en">Stemma House</span>
+    </a>
+    <nav class="links" aria-label="Sekcje">
+      <a href="#prezent"><span lang="pl">Prezent</span><span lang="en">The gift</span></a>
+      <a href="#warsztat"><span lang="pl">Jak pracujemy</span><span lang="en">How we work</span></a>
+      <a href="#probka"><span lang="pl">Historie</span><span lang="en">Stories</span></a>
+      <a href="#produkty"><span lang="pl">Produkty</span><span lang="en">Products</span></a>
+      <a href="#pakiety"><span lang="pl">Pakiety</span><span lang="en">Packages</span></a>
+      <a href="#pytania"><span lang="pl">Pytania</span><span lang="en">Questions</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Język / Language">
+      <button type="button" data-set="pl" aria-pressed="true">PL</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn" href="#kontakt"><span lang="pl">Umów rozmowę</span><span lang="en">Book a call</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <h1 id="h1"><span lang="pl">Historia rodziny, oprawiona i&nbsp;udokumentowana.</span><span lang="en">Your family's history, bound and documented.</span></h1>
+      <p class="lead">
+        <span lang="pl">Odnajdujemy przodków w księgach parafialnych i archiwach, a wynik oddajemy jako prezent: księgę rodu w płóciennej oprawie, drzewo i mapę miejsc. Każdy fakt ma swoje źródło.</span>
+        <span lang="en">We trace ancestors through Polish parish books and state archives, then hand the result over as a gift: a cloth-bound family book, a tree and a map of places. Every fact carries its source.</span>
+      </p>
+      <div class="ctas">
+        <a class="btn" href="#kontakt"><span lang="pl">Umów rozmowę</span><span lang="en">Book a call</span></a>
+        <a class="btn ghost" href="#pakiety"><span lang="pl">Zobacz pakiety</span><span lang="en">See packages</span></a>
+      </div>
+      <p class="cap"><span lang="pl">Przyjmujemy 12 rodzin w roku</span><span lang="en">We take on 12 families a year</span></p>
+    </div>
+    <div>
+      <div class="still">
+        <img class="scan" src="img/drzewo-dominiak-hero.webp" width="1380" height="1010" alt="Fragment mapy rodu Dominiaków: tabliczki z imionami przodków na koronie drzewa, od Jakuba z 1765 roku do Wincentego zmarłego w 2000 roku" fetchpriority="high">
+        <div class="card1">
+          <b><span lang="pl">Mapa rodu</span><span lang="en">The family map</span></b>
+          <span lang="pl">Każda tabliczka to osoba. Kolor kropki mówi, czy potwierdza ją akt. Rodzina dostaje mapę razem z księgą.</span>
+          <span lang="en">Each plate is a person. The dot colour says whether a record proves it. The family receives the map with the book.</span>
+        </div>
+      </div>
+      <p class="credit">
+        <span lang="pl">Fragment prawdziwej mapy badań: Dominiakowie z Gęsina i ich rodziny. Żyjących wycięliśmy.</span>
+        <span lang="en">A section of a real research map: the Dominiaks of Gęsin and related families. Living people are cropped out.</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="prezent" aria-labelledby="h-gift">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-gift"><span lang="pl">Prezent w dwóch częściach</span><span lang="en">A gift in two parts</span></h2>
+      <p>
+        <span lang="pl">Rzetelne badania trwają miesiącami. Dlatego w dniu okazji wręczasz szkatułkę z pierwszym odnalezionym aktem, a księga przychodzi później, na wieczór premiery z całą rodziną.</span>
+        <span lang="en">Proper research takes months. So on the day you give a box holding the first record we found, and the book follows later, for a premiere evening with the whole family.</span>
+      </p>
+    </div>
+    <div class="moments">
+      <div class="moment">
+        <h3><span lang="pl">Szkatułka</span><span lang="en">The gift box</span></h3>
+        <div class="when"><span lang="pl">W dniu wręczenia</span><span lang="en">On the day</span></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12"/><path d="M3 10h18M8 14h4"/></svg><div><b><span lang="pl">Voucher z kodem QR</span><span lang="en">Voucher with a QR code</span></b><span><span lang="pl">Prowadzi do teczki rodziny, w której widać postęp badań.</span><span lang="en">Opens the family's folder, where research progress is visible.</span></span></div></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 12h6M9 15h4"/></svg><div><b><span lang="pl">Faksymile pierwszego aktu</span><span lang="en">Facsimile of the first record</span></b><span><span lang="pl">Odnajdujemy jeden akt przed wręczeniem, jeśli kupujący zna dane dziadków.</span><span lang="en">We find one record before the day, if the buyer knows the grandparents' details.</span></span></div></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/><circle cx="17" cy="16" r="1"/></svg><div><b><span lang="pl">Kwestionariusz rodzinny</span><span lang="en">Family questionnaire</span></b><span><span lang="pl">Imiona, miejsca, zdjęcia, rodzinne opowieści. Od tego zaczynamy.</span><span lang="en">Names, places, photos, family stories. This is where we start.</span></span></div></li>
+        </ul>
+      </div>
+      <div class="moment">
+        <h3><span lang="pl">Wieczór premiery</span><span lang="en">The premiere evening</span></h3>
+        <div class="when"><span lang="pl">Po 3-5 miesiącach</span><span lang="en">After 3-5 months</span></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z"/></svg><div><b><span lang="pl">Księga rodu w płóciennej oprawie</span><span lang="en">Cloth-bound family book</span></b><span><span lang="pl">Historia pokolenie po pokoleniu, skany aktów i ich odczyty.</span><span lang="en">The story generation by generation, record scans and their readings.</span></span></div></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V9M12 13l-5-4M12 13l5-4M7 9V5M17 9V5M12 9V5"/></svg><div><b><span lang="pl">Plakat drzewa</span><span lang="en">Tree poster</span></b><span><span lang="pl">Drukowany w dużym formacie, gotowy do oprawy.</span><span lang="en">Printed large, ready for framing.</span></span></div></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg><div><b><span lang="pl">Mapa miejsc i teczka cyfrowa</span><span lang="en">Map of places and digital folder</span></b><span><span lang="pl">Wsie, parafie i wędrówki rodziny na interaktywnej mapie.</span><span lang="en">Villages, parishes and the family's moves on an interactive map.</span></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="jak" class="steps" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-how"><span lang="pl">Jak to działa</span><span lang="en">How it works</span></h2>
+      <p><span lang="pl">Kupujący zajmuje się tylko pierwszym krokiem. Resztę prowadzimy z obdarowanym i jego rodziną. <a href="#warsztat">Szczegółowy przebieg pracy</a></span><span lang="en">The buyer only takes the first step. We run the rest with the recipient and their family. <a href="#warsztat">The detailed workflow</a></span></p>
+    </div>
+    <div class="track">
+      <div class="step on"><div class="dot"></div><div><h3><span lang="pl">Rozmowa</span><span lang="en">A call</span></h3><div class="d"><span lang="pl">Tydzień 0</span><span lang="en">Week 0</span></div><p><span lang="pl">Ustalamy, czyją historię badamy, na jaką okazję i co już wiadomo. Dobieramy pakiet.</span><span lang="en">We agree whose story we research, for what occasion and what is already known. We pick a package.</span></p></div></div>
+      <div class="step"><div class="dot"></div><div><h3><span lang="pl">Wręczenie</span><span lang="en">The giving</span></h3><div class="d"><span lang="pl">Dzień okazji</span><span lang="en">The occasion</span></div><p><span lang="pl">Szkatułka z voucherem i pierwszym aktem trafia do Ciebie na czas.</span><span lang="en">The box with the voucher and the first record reaches you in time.</span></p></div></div>
+      <div class="step"><div class="dot"></div><div><h3><span lang="pl">Badania</span><span lang="en">Research</span></h3><div class="d"><span lang="pl">Od 6 tygodni do kilku miesięcy</span><span lang="en">6 weeks to several months</span></div><p><span lang="pl">Najpierw krótkie rozpoznanie, czy księgi przetrwały. Potem kwerendy w archiwach, odczyty, weryfikacja.</span><span lang="en">First a short scoping check on which books survived. Then archive queries, readings, verification.</span></p></div></div>
+      <div class="step"><div class="dot"></div><div><h3><span lang="pl">Premiera</span><span lang="en">The premiere</span></h3><div class="d"><span lang="pl">Finał</span><span lang="en">The finale</span></div><p><span lang="pl">Księga, plakat i mapa. Możemy poprowadzić spotkanie z rodziną i opowiedzieć, co znaleźliśmy.</span><span lang="en">The book, poster and map. We can host the family gathering and walk everyone through the findings.</span></p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="probka" class="sample" aria-labelledby="h-sample">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-sample"><span lang="pl">Dwie prawdziwe historie</span><span lang="en">Two real stories</span></h2>
+      <p><span lang="pl">Tak wygląda praca, z której powstaje księga. Każda pozycja to akt przeczytany w oryginale, z sygnaturą i oceną pewności. Obie historie pochodzą z badań rodziny założyciela pracowni i są publikowane za zgodą rodziny. Pokazujemy wyłącznie osoby zmarłe.</span><span lang="en">This is the work a book is made of. Each entry is a record read in the original, with its archive reference and a confidence rating. Both stories come from research into the founder's own family and are published with the family's consent. Only deceased people are shown.</span></p>
+    </div>
+
+    <div class="cases" role="tablist" aria-label="Historie">
+      <button type="button" role="tab" id="t-dom" aria-controls="c-dom" aria-selected="true"><b><span lang="pl">Dominiakowie z Gęsina</span><span lang="en">The Dominiaks of Gęsin</span></b><span>Kujawy, 1788-2000</span></button>
+      <button type="button" role="tab" id="t-woj" aria-controls="c-woj" aria-selected="false" tabindex="-1"><b><span lang="pl">Wojtewiczowie: Prusy, Kujawy, Ameryka</span><span lang="en">The Wojtewiczs: Prussia, Kujawy, America</span></b><span>1741-1947</span></button>
+    </div>
+
+    <div class="case" id="c-dom" role="tabpanel" aria-labelledby="t-dom">
+      <p class="intro"><span lang="pl">Linia męska Dominiaków z kilku wsi nad Wisłą, opisana do pokolenia pradziadka Wincentego. Akty czytamy po kolei, ponieważ tylko tak widać, kto komu był chrzestnym, świadkiem i teściem. Drzewo tej linii widać na początku strony.</span><span lang="en">The Dominiak male line from a few villages near the Vistula, traced to the generation of great-grandfather Wincenty. We read the records in order, as that is the only way to see who was whose godparent, witness and father-in-law. The tree of this line is at the top of the page.</span></p>
+      <ol class="recs">
+        <li class="rec"><div class="yr num">1788</div><div><h3><span lang="pl">Ślub Jakuba Dominiaka i Jadwigi</span><span lang="en">Jakub Dominiak marries Jadwiga</span></h3><p><span lang="pl">Parafia Koneck, wieś Gęsin. Najstarszy znany punkt linii.</span><span lang="en">Koneck parish, village of Gęsin. The oldest known point of the line.</span></p><div class="src"><span class="lv a"><span lang="pl">prawie pewne</span><span lang="en">almost certain</span></span><code>Wyciąg metryk Koneck 1729-1808, 71/208/0/-/1, małżeństwa 1788 nr 4</code></div></div></li>
+        <li class="rec"><div class="yr num">1839<small>12 II</small></div><div><h3><span lang="pl">Chrzest Macieja Dominiaka</span><span lang="en">Maciej Dominiak is baptised</span></h3><p><span lang="pl">Gzin, syn Jana i Magdaleny z Danielaków. Ojcem chrzestnym jest Wojciech Bryłł, gospodarz z Gęsina.</span><span lang="en">Gzin, son of Jan and Magdalena née Danielak. His godfather is Wojciech Bryłł, a farmer from Gęsin.</span></p><div class="src"><span class="lv p"><span lang="pl">pewne</span><span lang="en">proven</span></span><code>AP Toruń O. Włocławek, 71/208/0, Koneck 1839 akt 17</code></div></div></li>
+        <li class="rec star"><div class="yr num">1867<small>28 V</small></div><div><h3><span lang="pl">Chrzestny z 1839 roku zostaje teściem</span><span lang="en">The godfather of 1839 becomes the father-in-law</span></h3><p><span lang="pl">Maciej, 27-letni wdowiec, żeni się z 17-letnią Franciszką. Jej ojciec, Wojciech Bryłł, 28 lat wcześniej trzymał Macieja do chrztu.</span><span lang="en">Maciej, a 27-year-old widower, marries Franciszka, 17. Her father, Wojciech Bryłł, had held Maciej at his baptism 28 years earlier.</span></p><div class="src"><span class="lv p"><span lang="pl">pewne</span><span lang="en">proven</span></span><code>71/208/0, Koneck 1867 akt 5</code></div></div></li>
+        <li class="rec"><div class="yr num">1883<small>3 III</small></div><div><h3><span lang="pl">Franciszek przychodzi na świat w Bobrownikach</span><span lang="en">Franciszek is born in Bobrowniki</span></h3><p><span lang="pl">Syn Macieja i Franciszki, w posadzie nad Wisłą. W 1867 roku Maciej był wyrobnikiem, w 1883 roku jest już rolnikiem.</span><span lang="en">Son of Maciej and Franciszka, in a riverside settlement on the Vistula. In 1867 Maciej was a day labourer; by 1883 he is a farmer.</span></p><div class="src"><span class="lv a"><span lang="pl">prawie pewne</span><span lang="en">almost certain</span></span><code>71/181/0, Bobrowniki 1883 akt 19</code></div></div></li>
+        <li class="rec star"><div class="yr num">1906<small>3 IV</small></div><div><h3><span lang="pl">„Franciszek Domenik z Kopriana” płynie do Ameryki</span><span lang="en">"Franciszek Domenik from Kopriana" sails to America</span></h3><p><span lang="pl">Lista pasażerów statku Vaderland z Antwerpii: 23 lata, kawaler, robotnik, jedzie do szwagra w Jersey City. W 1909 roku jest tam nadal, a potem wraca, żeni się i zostaje gospodarzem. Stąd rodzinna opowieść o bracie w Ameryce.</span><span lang="en">The passenger list of the Vaderland from Antwerp: aged 23, single, labourer, heading to his brother-in-law in Jersey City. He is still there in 1909, then returns, marries and becomes a farmer. Hence the family story of a brother in America.</span></p><div class="src"><span class="lv n"><span lang="pl">prawdopodobne</span><span lang="en">probable</span></span><code>Archiwa Narodowe USA (NARA), listy pasażerów, T715, rolka 685</code></div></div></li>
+        <li class="rec"><div class="yr num">1915<small>18 II</small></div><div><h3><span lang="pl">Śmierć Macieja w Cypriance</span><span lang="en">Maciej dies in Cyprianka</span></h3><p><span lang="pl">Pozostawił wdowę Franciszkę i synów, w tym Franciszka i Andrzeja, bohatera ciekawostki niżej.</span><span lang="en">He left his widow Franciszka and sons, among them Franciszek and Andrzej, the hero of a story below.</span></p><div class="src"><span class="lv p"><span lang="pl">pewne</span><span lang="en">proven</span></span><code>71/190/0, Chełmica 1915 akt 9</code></div></div></li>
+        <li class="rec"><div class="yr num">1917<small>12 I</small></div><div><h3><span lang="pl">Urodzenie Wincentego w Uklejewcu</span><span lang="en">Wincenty is born in Uklejewiec</span></h3><p><span lang="pl">Syn Franciszka, gospodarza, i Teofili z Szychulskich. Dopisek na marginesie aktu podaje datę jego śmierci 83 lata później.</span><span lang="en">Son of Franciszek, a farmer, and Teofila née Szychulska. A note in the margin of the record gives the date of his death 83 years later.</span></p><div class="src"><span class="lv p"><span lang="pl">pewne</span><span lang="en">proven</span></span><code>71/190/0, Chełmica 1917 akt 8</code></div></div></li>
+        <li class="rec"><div class="yr num">1918<small>17 VI</small></div><div><h3><span lang="pl">Teofila umiera w wieku 25 lat</span><span lang="en">Teofila dies at 25</span></h3><p><span lang="pl">Wincenty ma wtedy półtora roku. Rodzina pamięta, że zginęła w wypadku. Data jest w indeksie aktów, przyczyny jeszcze nie potwierdziliśmy.</span><span lang="en">Wincenty is eighteen months old. The family remembers that she died in an accident. The date is in the record index; the cause is not yet confirmed.</span></p><div class="src"><span class="lv a"><span lang="pl">prawie pewne</span><span lang="en">almost certain</span></span><code>71/190/0, Chełmica 1918 zgony akt 51 (indeks)</code></div></div></li>
+        <li class="rec"><div class="yr num">1926</div><div><h3><span lang="pl">Dziewięciolatek podpisuje list do Ameryki</span><span lang="en">A nine-year-old signs a letter to America</span></h3><p><span lang="pl">Na 150-lecie niepodległości Stanów Zjednoczonych polskie szkoły zbierały podpisy pod Deklaracją Podziwu i Przyjaźni. Wincenty, uczeń szkoły w Fabiankach, podpisał się pod numerem 3.</span><span lang="en">For the 150th anniversary of US independence, Polish schools gathered signatures for the Declaration of Admiration and Friendship. Wincenty, a pupil at the Fabianki school, signed as number 3.</span></p><div class="src"><span class="lv n"><span lang="pl">prawdopodobne</span><span lang="en">probable</span></span><code>Polish Declarations of Admiration and Friendship for the United States, t. 46 s. 294</code></div></div></li>
+        <li class="rec"><div class="yr num">2000<small>31 I</small></div><div><h3><span lang="pl">Wincenty umiera w Cypriance</span><span lang="en">Wincenty dies in Cyprianka</span></h3><p><span lang="pl">Gospodarz na ośmiu hektarach. W latach pięćdziesiątych wynajmował izbę na szkołę, o czym pisze kronika szkoły w Cypriance.</span><span lang="en">A farmer on eight hectares. In the 1950s he let a room to the village school, as the Cyprianka school chronicle records.</span></p><div class="src"><span class="lv p"><span lang="pl">pewne</span><span lang="en">proven</span></span><code>USC Fabianki, akt zgonu 9/2000; kronika SP Cyprianka</code></div></div></li>
+        <li class="rec gap"><div class="yr num">?</div><div><h3><span lang="pl">Czego nie znaleźliśmy</span><span lang="en">What we did not find</span></h3><p><span lang="pl">Zgonów Jakuba i Jadwigi. W zespole Konecka brakuje ksiąg z lat 1809-1823 i 1825. Następny krok: Archiwum Diecezjalne we Włocławku. W księdze rodu luki opisujemy wprost.</span><span lang="en">The deaths of Jakub and Jadwiga. The Koneck fond lacks the books of 1809-1823 and 1825. Next step: the Diocesan Archive in Włocławek. In the family book, gaps are stated plainly.</span></p><div class="src"><span class="lv n"><span lang="pl">otwarte</span><span lang="en">open</span></span></div></div></li>
+      </ol>
+    </div>
+
+    <div class="case" id="c-woj" role="tabpanel" aria-labelledby="t-woj" hidden>
+      <p class="intro"><span lang="pl">Rodzina, która z Prus przeszła do Królestwa Polskiego, a potem trzy razy przepłynęła ocean. Pracowaliśmy razem z krewnymi w Stanach: oni szukali w spisach i listach pasażerów, my w księgach polskich i pruskich. Całość powstała po polsku i po angielsku.</span><span lang="en">A family that moved from Prussia into the Kingdom of Poland, then crossed the ocean three times. We worked together with relatives in the United States: they searched censuses and passenger lists, we searched Polish and Prussian parish books. Everything was produced in Polish and English.</span></p>
+      <figure class="tree"><img src="img/drzewo-wojtewicz.webp" width="1600" height="1280" alt="Ta sama mapa, linia matki: Wojtewiczowie z Niżywięcia, Józefkowa i Maliszewa oraz ich gałąź w Stanach. Żyjących wycięliśmy." loading="lazy"><figcaption><span lang="pl">Ta sama mapa, linia matki: Wojtewiczowie z Niżywięcia, Józefkowa i Maliszewa oraz ich gałąź w Stanach. Bordowa kropka to osoba potwierdzona aktem, złota to ustalenie prawie pewne. Żyjących wycięliśmy.</span><span lang="en">The same map, the maternal line: the Wojtewiczs of Niżywięć, Józefkowo and Maliszewo, and their branch in the US. A dark red dot marks a person proven by a record, a gold dot an almost certain finding. Living people are cropped out.</span></figcaption></figure>
+      <ol class="recs">
+        <li class="rec"><div class="yr num">1741<small>7 V</small></div><div><h3><span lang="pl">Chrzest Stanisława Woytowicza w Niżywięciu</span><span lang="en">Stanisław Woytowicz is baptised in Niżywięć</span></h3><p><span lang="pl">Wieś pod Brodnicą, wtedy w Prusach Królewskich. Wpis po łacinie, ojciec Mateusz.</span><span lang="en">A village near Brodnica, then in Royal Prussia. A Latin entry, father Mateusz.</span></p><div class="src"><span class="lv n"><span lang="pl">prawdopodobne</span><span lang="en">probable</span></span><code>Księgi parafii Niżywięć, chrzty 1719-1754, k. 157</code></div></div></li>
+        <li class="rec"><div class="yr num">1788<small>6 XI</small></div><div><h3><span lang="pl">Pięćdziesięcioletni wdowiec i dwudziestoletnia panna</span><span lang="en">A widower of fifty and a bride of twenty</span></h3><p><span lang="pl">Stanisław żeni się drugi raz, z Katarzyną Jurkiewiczówną. Z tego małżeństwa rodzi się Wojciech, ojciec Wincentego.</span><span lang="en">Stanisław marries for the second time, to Katarzyna Jurkiewicz. This marriage produces Wojciech, Wincenty's father.</span></p><div class="src"><span class="lv p"><span lang="pl">pewne</span><span lang="en">proven</span></span><code>Niżywięć (Seeheim), małżeństwa 1759-1797, s. 69</code></div></div></li>
+        <li class="rec"><div class="yr num">1839<small>19 VII</small></div><div><h3><span lang="pl">Wincenty rodzi się w Prusach, żeni się w Królestwie</span><span lang="en">Wincenty is born in Prussia, marries in the Kingdom of Poland</span></h3><p><span lang="pl">Chrzest w Mszanie, w pruskim powiecie Strasburg. W 1865 roku jest już wyrobnikiem w Józefkowie po rosyjskiej stronie granicy i bierze ślub w Skępem.</span><span lang="en">Baptised in Mszano, in the Prussian district of Strasburg. By 1865 he is a labourer in Józefkowo on the Russian side of the border and marries in Skępe.</span></p><div class="src"><span class="lv p"><span lang="pl">pewne</span><span lang="en">proven</span></span><code>Mszano, chrzty 1839 s. 104 nr 19 (oryg. Geheimes Staatsarchiv, Berlin); Skępe 1865 akt 30</code></div></div></li>
+        <li class="rec"><div class="yr num">1909<small>28 III</small></div><div><h3><span lang="pl">Wnuk przychodzi na świat w Huntington pod Nowym Jorkiem</span><span lang="en">A grandson is born in Huntington, New York</span></h3><p><span lang="pl">Kazimierz, syn Andrzeja. Kilka lat później rodzina jest z powrotem pod Lipnem: matka umiera w Brzeźnie w 1915 roku.</span><span lang="en">Kazimierz, son of Andrzej. A few years later the family is back near Lipno: his mother dies in Brzeźno in 1915.</span></p><div class="src"><span class="lv a"><span lang="pl">prawie pewne</span><span lang="en">almost certain</span></span><code>Akta Social Security (USA); AP Toruń O. Włocławek, Lipno 1915 zgony akt 27</code></div></div></li>
+        <li class="rec star"><div class="yr num">1938</div><div><h3><span lang="pl">Rodzinna pamięć poprawiona przez listę pasażerów</span><span lang="en">Family memory corrected by a passenger list</span></h3><p><span lang="pl">Rodzina wspominała, że Kazimierz wrócił do Ameryki w czasie wojny. Lista pasażerów statku Batory pokazuje, że przypłynął do Nowego Jorku już w 1938 roku, jako 29-latek urodzony w Huntington.</span><span lang="en">The family remembered Kazimierz returning to America during the war. The passenger list of the liner Batory shows he reached New York in 1938, aged 29, born in Huntington.</span></p><div class="src"><span class="lv p"><span lang="pl">pewne</span><span lang="en">proven</span></span><code>Archiwa Narodowe USA (NARA), listy pasażerów, T715, rolka 6153</code></div></div></li>
+        <li class="rec"><div class="yr num">1944<small>15 XII</small></div><div><h3><span lang="pl">Apolonia, rozstrzelana przez Niemców</span><span lang="en">Apolonia, shot by the Germans</span></h3><p><span lang="pl">Druga żona Kazimierza została w Polsce z dziećmi. Rodzinna relacja o jej śmierci znalazła potwierdzenie w ankietach o ofiarach wojny.</span><span lang="en">Kazimierz's second wife stayed in Poland with the children. The family's account of her death is confirmed by the wartime victims survey.</span></p><div class="src"><span class="lv n"><span lang="pl">prawdopodobne</span><span lang="en">probable</span></span><code>Archiwum IPN, BU 2448/102 s. 225</code></div></div></li>
+        <li class="rec"><div class="yr num">1947<small>23 XII</small></div><div><h3><span lang="pl">Dwóch braci wypływa z Gdyni do ojca</span><span lang="en">Two brothers sail from Gdynia to their father</span></h3><p><span lang="pl">Kazimierz junior, 17 lat, i Jerzy, 10 lat, płyną statkiem Ernie Pyle jako obywatele amerykańscy. Ich dalsze losy w Michigan i Teksasie odtworzyliśmy z prasy i spisów.</span><span lang="en">Kazimierz junior, 17, and Jerzy, 10, sail on the Ernie Pyle as US citizens. We traced their later lives in Michigan and Texas through newspapers and censuses.</span></p><div class="src"><span class="lv a"><span lang="pl">prawie pewne</span><span lang="en">almost certain</span></span><code>Archiwa Narodowe USA (NARA), S.S. Ernie Pyle, T715, rolka 7527, arkusz 18</code></div></div></li>
+        <li class="rec gap"><div class="yr num">?</div><div><h3><span lang="pl">Co jeszcze sprawdzamy</span><span lang="en">What we are still checking</span></h3><p><span lang="pl">Nowojorski akt urodzenia Kazimierza z 1909 roku, który ma ostatecznie potwierdzić jego rodziców. Do tego czasu ta para w drzewie ma etykietę „prawie pewne”.</span><span lang="en">Kazimierz's 1909 New York birth certificate, which should settle his parents for good. Until then that link in the tree stays "almost certain".</span></p><div class="src"><span class="lv h"><span lang="pl">hipoteza</span><span lang="en">hypothesis</span></span></div></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="ciekawostki" class="curio" aria-labelledby="h-curio">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-curio"><span lang="pl">Rzeczy, których nie ma w drzewie</span><span lang="en">Things a tree won't tell you</span></h2>
+      <p><span lang="pl">Poza datami z aktów szukamy śladów w gazetach, pieśniach i notatkach na marginesach ksiąg. Kilka znalezisk z tych samych kwerend.</span><span lang="en">Beyond the dates in the records, we look for traces in newspapers, songs and notes in the margins of parish books. A few finds from the same searches.</span></p>
+    </div>
+    <div class="curio-grid">
+      <figure class="clip">
+        <img src="img/gazeta-1923.webp" width="1214" height="895" alt="Wycinek ze Słowa Kujawskiego nr 54 z 8 marca 1923: winieta gazety i notatka Tajna gorzelnia o Andrzeju Dominiaku z Cyprjanki" loading="lazy">
+        <figcaption><span lang="pl">Andrzej, syn Macieja z pierwszej historii, w 1923 roku miał ponad 50 lat i własną bimbrownię. Sprawa trafiła do sądu, a akt sądowych szukamy w archiwum. Rodzina pamięta, że bimber pędził później także jego bratanek Wincenty. Słowo Kujawskie, 8 marca 1923, nr 54, s. 3.</span><span lang="en">Andrzej, Maciej's son from the first story, was over 50 in 1923 and ran his own still. The case went to court, and we are searching the archive for its files. The family remembers that his nephew Wincenty later distilled too. Słowo Kujawskie, 8 March 1923, no. 54, p. 3. (The note reads: "Secret distillery. The police of Dolny Szpetal discovered a secret distillery in the home of villager Andrzej Dominiak in the village of Cyprjanka. The apparatus was confiscated. After a report was drawn up, the case was sent to court.")</span></figcaption>
+      </figure>
+      <figure class="kolberg">
+        <img src="img/kolberg-s148.webp" width="700" height="1130" alt="Strona z nutami kujawiaka nr 300, opisanego jako od Służewa (Koneck, Gęsin)" loading="lazy">
+        <figcaption><span lang="pl">Oskar Kolberg spisał kujawiaka nr 300 „od Służewa (Koneck, Gęsin)”, czyli z wsi Dominiaków. Lud, Kujawy cz. 2, s. 148.</span><span lang="en">Oskar Kolberg noted kujawiak dance no. 300 "from Służewo (Koneck, Gęsin)", the Dominiaks' village. Lud, Kujawy part 2, p. 148.</span></figcaption>
+      </figure>
+      <ul class="facts">
+        <li><h3><span lang="pl">Dwie siostry, jeden mąż</span><span lang="en">Two sisters, one husband</span></h3><p><span lang="pl">Andrzej Wojtewicz ożenił się w 1896 roku z Antoniną Wojciechowską. Zmarła po kilku tygodniach, a rok później wziął ślub z jej siostrą Kazimierą, za dyspensą z powinowactwa pierwszego stopnia.</span><span lang="en">Andrzej Wojtewicz married Antonina Wojciechowska in 1896. She died within weeks, and a year later he married her sister Kazimiera, with a dispensation for first-degree affinity.</span></p><code>Lipno 1896 akt 35, 1897 akt 34</code></li>
+        <li><h3><span lang="pl">Rutkowska, która była Ruszkowską</span><span lang="en">Rutkowska, who was really Ruszkowska</span></h3><p><span lang="pl">Popularny indeks podaje matkę dzieci Wincentego jako Rutkowską. W cyrylicy Рушковская i Рутковская łatwo pomylić. Odczyt pięciu oryginalnych aktów rozstrzygnął: Ruszkowska.</span><span lang="en">A popular index gives the mother of Wincenty's children as Rutkowska. In Cyrillic, Рушковская and Рутковская are easy to confuse. Reading five original records settled it: Ruszkowska.</span></p><code>Skępe 1888 akt 139; Lipno 1896/35, 1897/34; Chełmica 1894/3</code></li>
+        <li><h3><span lang="pl">Bliźnięta z Gęsina</span><span lang="en">The twins of Gęsin</span></h3><p><span lang="pl">16 grudnia 1829 roku Janowi Dominiakowi urodzili się bliźniacy, Tomasz i Szczepan. Jeden akt, dwa imiona.</span><span lang="en">On 16 December 1829 Jan Dominiak's twins, Tomasz and Szczepan, were born. One record, two names.</span></p><code>Koneck, urodzenia 1829 akt 79</code></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="produkty" class="prod" aria-labelledby="h-prod">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-prod"><span lang="pl">Co dostaje rodzina</span><span lang="en">What the family receives</span></h2>
+      <p><span lang="pl">Oprócz księgi rodzina dostaje rejestr aktów, mapy i raport z tego, czego jeszcze nie wiemy. Kliknij miniaturę, żeby zobaczyć prawdziwy przykład z naszych historii.</span><span lang="en">Besides the book, the family receives a register of records, maps and a report on what is still unknown. Click a thumbnail to see a real example from our two stories.</span></p>
+    </div>
+    <table class="matrix">
+      <thead><tr><th><span lang="pl">Produkt</span><span lang="en">Product</span></th><th><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></th><th><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></th><th><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></th></tr></thead>
+      <tbody>
+<tr><td><div class="pr"><button type="button" class="th" data-full="img/rejestr-aktow.webp" aria-label="Powiększ"><img src="img/rejestr-aktow.webp" width="1600" height="1536" alt="" loading="lazy"><span class="cap" hidden><span lang="pl">Fragment prawdziwego rejestru aktów z badań Wojtewiczów i Dominiaków.</span><span lang="en">A section of a real records register from the Wojtewicz and Dominiak research.</span></span></button><div><b><span lang="pl">Rejestr aktów</span><span lang="en">Register of records</span></b><span class="d"><span lang="pl">Każdy akt w jednej tabeli: data, rodzaj, osoby, miejsce, sygnatura, link do skanu.</span><span lang="en">Every record in one table: date, type, people, place, archive reference, link to the scan.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><button type="button" class="th" data-full="img/prod-odczyt.webp" aria-label="Powiększ"><img src="img/prod-odczyt.webp" width="1500" height="1126" alt="" loading="lazy"><span class="cap" hidden><span lang="pl">Odczyt i tłumaczenie łacińskiego aktu ślubu z 1818 roku.</span><span lang="en">Transcription and translation of a Latin marriage record of 1818.</span></span></button><div><b><span lang="pl">Skany z odczytem i tłumaczeniem</span><span lang="en">Scans with transcription and translation</span></b><span class="d"><span lang="pl">Akty po łacinie, rosyjsku i niemiecku przepisane i przetłumaczone.</span><span lang="en">Records in Latin, Russian and German, transcribed and translated.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><button type="button" class="th" data-full="img/prod-raport.webp" aria-label="Powiększ"><img src="img/prod-raport.webp" width="1600" height="962" alt="" loading="lazy"><span class="cap" hidden><span lang="pl">Fragment prawdziwego raportu: czego brakuje i gdzie o to pytać.</span><span lang="en">A section of a real report: what is missing and where to ask.</span></span></button><div><b><span lang="pl">Raport luk i hipotez</span><span lang="en">Report of gaps and hypotheses</span></b><span class="d"><span lang="pl">Czego nie znaleźliśmy, dlaczego i gdzie jeszcze warto szukać.</span><span lang="en">What we did not find, why, and where it is still worth looking.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><button type="button" class="th" data-full="img/prod-gedcom.webp" aria-label="Powiększ"><img src="img/prod-gedcom.webp" width="1500" height="1126" alt="" loading="lazy"><span class="cap" hidden><span lang="pl">Fragment pliku GEDCOM: każdy fakt ze źródłem i stopniem pewności.</span><span lang="en">A GEDCOM excerpt: every fact with its source and confidence.</span></span></button><div><b><span lang="pl">Drzewo cyfrowe</span><span lang="en">Digital tree</span></b><span class="d"><span lang="pl">Plik GEDCOM do MyHeritage, Ancestry i innych programów, plus arkusz Excel.</span><span lang="en">A GEDCOM file for MyHeritage, Ancestry and other software, plus an Excel sheet.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><button type="button" class="th" data-full="img/drzewo-dominiak-hero.webp" aria-label="Powiększ"><img src="img/drzewo-dominiak-hero.webp" width="1380" height="1010" alt="" loading="lazy"><span class="cap" hidden><span lang="pl">Fragment prawdziwej mapy rodu Dominiaków. Żyjących wycięliśmy.</span><span lang="en">A section of the real Dominiak family map. Living people are cropped out.</span></span></button><div><b><span lang="pl">Interaktywna mapa rodu</span><span lang="en">Interactive family map</span></b><span class="d"><span lang="pl">Drzewo z tabliczkami, karty osób i etykiety pewności, w przeglądarce.</span><span lang="en">A tree of name plates, person cards and confidence labels, in the browser.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><span class="no" role="img" aria-label="nie"></span></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><button type="button" class="th" data-full="img/mapa-migracji.webp" aria-label="Powiększ"><img src="img/mapa-migracji.webp" width="1600" height="1420" alt="" loading="lazy"><span class="cap" hidden><span lang="pl">Trasa Wojtewiczów: Niżywięć, Józefkowo, Maliszewo, Detroit i Teksas.</span><span lang="en">The Wojtewicz route: Niżywięć, Józefkowo, Maliszewo, Detroit and Texas.</span></span></button><div><b><span lang="pl">Mapa migracji</span><span lang="en">Migration map</span></b><span class="d"><span lang="pl">Gdzie żyła każda gałąź i dokąd wyjeżdżała, na mapie i osi czasu.</span><span lang="en">Where each branch lived and where it moved, on a map and a timeline.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><span class="no" role="img" aria-label="nie"></span></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><button type="button" class="th" data-full="img/gazeta-1923.webp" aria-label="Powiększ"><img src="img/gazeta-1923.webp" width="1214" height="895" alt="" loading="lazy"><span class="cap" hidden><span lang="pl">Notatka ze „Słowa Kujawskiego” z 1923 roku o tajnej gorzelni Andrzeja Dominiaka.</span><span lang="en">A 1923 newspaper note about Andrzej Dominiak's secret still.</span></span></button><div><b><span lang="pl">Kwerenda prasowa i ciekawostki</span><span lang="en">Newspaper search and stories</span></b><span class="d"><span lang="pl">Gazety, kroniki szkół, pieśni i inne ślady poza aktami.</span><span lang="en">Newspapers, school chronicles, songs and other traces beyond the records.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><span class="no" role="img" aria-label="nie"></span></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><button type="button" class="th" data-full="img/prod-ksiega.webp" aria-label="Powiększ"><img src="img/prod-ksiega.webp" width="1500" height="1126" alt="" loading="lazy"><span class="cap" hidden><span lang="pl">Projekt rozkładówki księgi, na prawdziwych danych Dominiaków.</span><span lang="en">A design of a book spread, using real Dominiak data.</span></span></button><div><b><span lang="pl">Księga rodu w płótnie</span><span lang="en">Cloth-bound family book</span></b><span class="d"><span lang="pl">Historia pokolenie po pokoleniu ze skanami i mapami.</span><span lang="en">The story generation by generation, with scans and maps.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><span class="no" role="img" aria-label="nie"></span></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><span lang="pl">2 egz.</span><span lang="en">2 copies</span></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><span lang="pl">dla całej rodziny</span><span lang="en">for the family</span></td></tr>
+<tr><td><div class="pr"><button type="button" class="th" data-full="img/drzewo-wojtewicz.webp" aria-label="Powiększ"><img src="img/drzewo-wojtewicz.webp" width="1600" height="1280" alt="" loading="lazy"><span class="cap" hidden><span lang="pl">Drzewo Wojtewiczów, które trafia na plakat. Żyjących wycięliśmy.</span><span lang="en">The Wojtewicz tree that goes on the poster. Living people are cropped out.</span></span></button><div><b><span lang="pl">Plakat drzewa</span><span lang="en">Tree poster</span></b><span class="d"><span lang="pl">Drukowany w dużym formacie, gotowy do oprawy.</span><span lang="en">Printed large, ready for framing.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><span class="no" role="img" aria-label="nie"></span></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><button type="button" class="th" data-full="img/prod-szkatulka.webp" aria-label="Powiększ"><img src="img/prod-szkatulka.webp" width="1500" height="1126" alt="" loading="lazy"><span class="cap" hidden><span lang="pl">Projekt vouchera w szkatułce.</span><span lang="en">A design of the voucher in the gift box.</span></span></button><div><b><span lang="pl">Szkatułka z pierwszym aktem</span><span lang="en">Gift box with the first record</span></b><span class="d"><span lang="pl">Voucher, faksymile pierwszego znaleziska i kwestionariusz.</span><span lang="en">Voucher, facsimile of the first find and the questionnaire.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><span lang="pl">voucher</span><span lang="en">voucher</span></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><span class="th ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l5-14 3 8 2-4 6 10z"/><circle cx="17" cy="6" r="2"/></svg></span><div><b><span lang="pl">Kwerendy na miejscu</span><span lang="en">On-site research</span></b><span class="d"><span lang="pl">Wyjazdy do archiwów, parafii i na cmentarze.</span><span lang="en">Trips to archives, parishes and cemeteries.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><span class="no" role="img" aria-label="nie"></span></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><span lang="pl">gdy trzeba</span><span lang="en">if needed</span></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><span class="th ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4M9 21h6"/></svg></span><div><b><span lang="pl">Nagrany wywiad</span><span lang="en">Recorded interview</span></b><span class="d"><span lang="pl">Rozmowa z najstarszym członkiem rodziny, z transkrypcją.</span><span lang="en">A conversation with the eldest relative, transcribed.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><span class="no" role="img" aria-label="nie"></span></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><span class="no" role="img" aria-label="nie"></span></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+<tr><td><div class="pr"><span class="th ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v4M10 4h4M6 21V11l6-5 6 5v10M3 21h18M10 21v-5h4v5"/></svg></span><div><b><span lang="pl">Dzień w parafii przodków</span><span lang="en">A day in the ancestors' parish</span></b><span class="d"><span lang="pl">Kościół, cmentarz, wieś i archiwum z przewodnikiem.</span><span lang="en">Church, cemetery, village and archive, with a guide.</span></span></div></div></td><td><span class="ml"><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></span><span class="no" role="img" aria-label="nie"></span></td><td><span class="ml"><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></span><span class="no" role="img" aria-label="nie"></span></td><td><span class="ml"><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></span><svg class="ck" viewBox="0 0 16 16" role="img" aria-label="tak"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<dialog class="lb" id="lb" aria-label="Podgląd"><button type="button" class="lb-x" aria-label="Zamknij"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><img alt=""><p class="lb-c"></p></dialog>
+
+<section id="warsztat" class="work" aria-labelledby="h-work">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-work"><span lang="pl">Jak pracujemy</span><span lang="en">How we work</span></h2>
+      <p><span lang="pl">Siedem etapów pracy: co robimy, gdzie szukamy, dokąd jeździmy i czego potrzebujemy od rodziny.</span><span lang="en">Seven stages of work: what we do, where we search, where we travel and what we need from the family.</span></p>
+    </div>
+    <ol class="wflow">
+<li class="wf"><div class="wf-h"><span class="wf-n num">1</span><div><h3><span lang="pl">Formularz i rozmowa</span><span lang="en">Form and first call</span></h3><div class="wf-w"><span lang="pl">tydzień 0</span><span lang="en">week 0</span></div></div></div><div class="wf-b"><p><span lang="pl">Zbieramy wszystko, co rodzina już wie: imiona, daty i miejsca dziadków i pradziadków, rodzinne opowieści i legendy do sprawdzenia, tematy, których nie chcecie poruszać. Ustalamy, które linie badamy.</span><span lang="en">We gather everything the family already knows: names, dates and places of grandparents and great-grandparents, family stories and legends to verify, topics you would rather we left alone. We agree which lines to research.</span></p><div class="wf-g"><div><h4><span lang="pl">Jak</span><span lang="en">How</span></h4><ul class="chips"><li><span lang="pl">kwestionariusz online</span><span lang="en">online questionnaire</span></li><li><span lang="pl">rozmowa 30-60 min</span><span lang="en">30-60 min call</span></li></ul></div><div><h4><span lang="pl">Czego potrzebujemy od Was</span><span lang="en">What we need from you</span></h4><p class="need"><span lang="pl">Stare dokumenty z domu: akty, dowody, legitymacje, świadectwa, listy, zdjęcia z podpisami na odwrocie. Wystarczą zdjęcia telefonem.</span><span lang="en">Old documents from home: certificates, ID cards, school reports, letters, photos with writing on the back. Phone photos are enough.</span></p></div></div></div></li>
+<li class="wf"><div class="wf-h"><span class="wf-n num">2</span><div><h3><span lang="pl">Pełnomocnictwa i zgody</span><span lang="en">Powers of attorney and consents</span></h3><div class="wf-w"><span lang="pl">tydzień 1</span><span lang="en">week 1</span></div></div></div><div class="wf-b"><p><span lang="pl">Przygotowujemy gotowe pisma do podpisu. Młodsze akty, czyli urodzenia sprzed mniej niż 100 lat oraz małżeństwa i zgony sprzed mniej niż 80 lat, urzędy stanu cywilnego wydają tylko osobie, której akt dotyczy, jej najbliższej rodzinie albo osobie z interesem prawnym. Dlatego obdarowany udziela nam pełnomocnictwa.</span><span lang="en">We prepare ready-to-sign letters. Recent records (births under 100 years old, marriages and deaths under 80) are released by Polish registry offices only to the person concerned, close family or someone with a legal interest. So the recipient grants us a power of attorney.</span></p><div class="wf-g"><div><h4><span lang="pl">Dokumenty</span><span lang="en">Documents</span></h4><ul class="chips"><li><span lang="pl">pełnomocnictwo do USC</span><span lang="en">registry office power of attorney</span></li><li><span lang="pl">prośby do archiwów kościelnych</span><span lang="en">letters to church archives</span></li><li><span lang="pl">wnioski do archiwów instytucji, gdy trzeba</span><span lang="en">applications to institutional archives, if needed</span></li><li><span lang="pl">zgody osób żyjących</span><span lang="en">consents of living relatives</span></li></ul></div><div><h4><span lang="pl">Czego potrzebujemy od Was</span><span lang="en">What we need from you</span></h4><p class="need"><span lang="pl">Podpis obdarowanego na pełnomocnictwie i zgody żyjących, których historia ma się znaleźć w księdze.</span><span lang="en">The recipient's signature on the power of attorney, and consent from living people who will appear in the book.</span></p></div></div></div></li>
+<li class="wf"><div class="wf-h"><span class="wf-n num">3</span><div><h3><span lang="pl">Rozpoznanie</span><span lang="en">Scoping</span></h3><div class="wf-w"><span lang="pl">tygodnie 1-3</span><span lang="en">weeks 1-3</span></div></div></div><div class="wf-b"><p><span lang="pl">Ustalamy parafie i urzędy dla każdej wsi, sprawdzamy, które księgi przetrwały i gdzie leżą. Drzewa z internetu traktujemy tylko jako trop. Kończymy planem kwerend i uczciwą oceną szans. Dopiero wtedy pobieramy resztę płatności.</span><span lang="en">We identify the parish and registry office for each village and check which books survived and where they are kept. Online trees are treated only as leads. We finish with a research plan and an honest assessment of the odds. Only then do we take the rest of the payment.</span></p><div class="wf-g"><div><h4><span lang="pl">Gdzie sprawdzamy</span><span lang="en">Where we look</span></h4><ul class="chips"><li><span lang="pl">indeksy metrykalne</span><span lang="en">parish record indexes</span></li><li><span lang="pl">cyfrowe zasoby archiwów państwowych</span><span lang="en">digitised state archive holdings</span></li><li><span lang="pl">skany ksiąg z towarzystw genealogicznych</span><span lang="en">book scans from genealogical societies</span></li><li><span lang="pl">międzynarodowe bazy skanów kościelnych</span><span lang="en">international church record databases</span></li><li><span lang="pl">zbiory z dawnych Prus i Niemiec</span><span lang="en">collections from former Prussia and Germany</span></li></ul></div><div><h4><span lang="pl">Czego potrzebujemy od Was</span><span lang="en">What we need from you</span></h4><p class="need"><span lang="pl">Krótka rozmowa o wynikach i zgoda na plan.</span><span lang="en">A short call about the findings and approval of the plan.</span></p></div></div></div></li>
+<li class="wf"><div class="wf-h"><span class="wf-n num">4</span><div><h3><span lang="pl">Kwerendy i zamówienia</span><span lang="en">Searches and requests</span></h3><div class="wf-w"><span lang="pl">tygodnie 2-10</span><span lang="en">weeks 2-10</span></div></div></div><div class="wf-b"><p><span lang="pl">Czytamy skany ksiąg akt po akcie. Gdzie skanów nie ma, zamawiamy kwerendy płatne w archiwach państwowych, odpisy z USC i pojedyncze akty z archiwów diecezjalnych, które całych ksiąg nie udostępniają. Równolegle przeszukujemy prasę, listy pasażerów i ewidencje wojenne.</span><span lang="en">We read the scanned books record by record. Where there are no scans, we order paid searches from state archives, certificates from registry offices and single records from diocesan archives that do not release whole books. In parallel we search newspapers, passenger lists and wartime registers.</span></p><div class="wf-g"><div><h4><span lang="pl">Gdzie sprawdzamy</span><span lang="en">Where we look</span></h4><ul class="chips"><li><span lang="pl">archiwa państwowe</span><span lang="en">state archives</span></li><li><span lang="pl">archiwa diecezjalne</span><span lang="en">diocesan archives</span></li><li><span lang="pl">urzędy stanu cywilnego</span><span lang="en">registry offices</span></li><li><span lang="pl">biblioteki cyfrowe z prasą archiwalną</span><span lang="en">digital libraries with old newspapers</span></li><li><span lang="pl">bazy ofiar wojen i represji</span><span lang="en">war and repression victim databases</span></li><li><span lang="pl">listy pasażerów i spisy ludności za granicą</span><span lang="en">passenger lists and foreign censuses</span></li><li><span lang="pl">bazy cmentarzy i nagrobków</span><span lang="en">cemetery and gravestone databases</span></li></ul></div><div><h4><span lang="pl">Czego potrzebujemy od Was</span><span lang="en">What we need from you</span></h4><p class="need"><span lang="pl">Archiwa odpowiadają w ciągu kilku dni albo kilku miesięcy. Postęp widać na bieżąco w teczce rodziny.</span><span lang="en">Archives reply within days or months. You can follow progress in the family folder.</span></p></div></div></div></li>
+<li class="wf"><div class="wf-h"><span class="wf-n num">5</span><div><h3><span lang="pl">Wyjazdy</span><span lang="en">Field trips</span></h3><div class="wf-w"><span lang="pl">gdy trzeba</span><span lang="en">when needed</span></div></div></div><div class="wf-b"><p><span lang="pl">Jeździmy tam, gdzie dokumentów nie ma w sieci: do archiwów diecezjalnych, które pozwalają przeglądać księgi tylko na miejscu, do archiwów państwowych po akta bez skanów (sądowe, hipoteczne, księgi ludności), do parafii, które nie oddały ksiąg, na cmentarze po inskrypcje i do wsi przodków po zdjęcia, kroniki szkół i rozmowy z mieszkańcami.</span><span lang="en">We travel where documents are not online: to diocesan archives that allow books to be read only on site, to state archives for unscanned files (court, mortgage, population registers), to parishes that kept their books, to cemeteries for inscriptions and to the ancestors' villages for photos, school chronicles and conversations with residents.</span></p><div class="wf-g"><div><h4><span lang="pl">Dokąd jeździmy</span><span lang="en">Where we travel</span></h4><ul class="chips"><li><span lang="pl">archiwa diecezjalne</span><span lang="en">diocesan archives</span></li><li><span lang="pl">oddziały archiwów państwowych</span><span lang="en">state archive branches</span></li><li><span lang="pl">kancelarie parafialne</span><span lang="en">parish offices</span></li><li><span lang="pl">cmentarze</span><span lang="en">cemeteries</span></li><li><span lang="pl">wsie przodków</span><span lang="en">ancestral villages</span></li></ul></div><div><h4><span lang="pl">Czego potrzebujemy od Was</span><span lang="en">What we need from you</span></h4><p class="need"><span lang="pl">W pakiecie Dziedzictwo możecie jechać z nami.</span><span lang="en">In the Heritage package you can come with us.</span></p></div></div></div></li>
+<li class="wf"><div class="wf-h"><span class="wf-n num">6</span><div><h3><span lang="pl">Odczyt i weryfikacja</span><span lang="en">Reading and verification</span></h3><div class="wf-w"><span lang="pl">przez cały czas</span><span lang="en">throughout</span></div></div></div><div class="wf-b"><p><span lang="pl">Przepisujemy i tłumaczymy akty z łaciny, rosyjskiego i niemieckiego. Każdy fakt dostaje źródło i etykietę pewności. Kluczowe powiązania, na przykład kto jest czyim ojcem, potwierdzamy co najmniej dwoma niezależnymi dokumentami. Rodzinne legendy konfrontujemy z aktami.</span><span lang="en">We transcribe and translate records from Latin, Russian and German. Every fact gets a source and a confidence label. Key links, such as who is whose father, are confirmed by at least two independent documents. Family legends are checked against the records.</span></p><div class="wf-g"><div><h4><span lang="pl">Zasady</span><span lang="en">Rules</span></h4><ul class="chips"><li><span lang="pl">etykiety pewności</span><span lang="en">confidence labels</span></li><li><span lang="pl">dwa niezależne źródła</span><span lang="en">two independent sources</span></li><li><span lang="pl">raport hipotez</span><span lang="en">hypothesis report</span></li></ul></div><div><h4><span lang="pl">Czego potrzebujemy od Was</span><span lang="en">What we need from you</span></h4><p class="need"><span lang="pl">Odpowiedzi na pytania o rodzinne wspomnienia, gdy archiwum nie daje rozstrzygnięcia.</span><span lang="en">Answers to questions about family memories when the archive gives no answer.</span></p></div></div></div></li>
+<li class="wf"><div class="wf-h"><span class="wf-n num">7</span><div><h3><span lang="pl">Księga i premiera</span><span lang="en">The book and the premiere</span></h3><div class="wf-w"><span lang="pl">miesiące 3-5</span><span lang="en">months 3-5</span></div></div></div><div class="wf-b"><p><span lang="pl">Piszemy księgę, projektujemy plakat i mapy, rodzina czyta szkic i zgłasza poprawki. Po druku spotykamy się na wieczorze premiery. Odpowiedzi z archiwów, które przyjdą później, dopisujemy do teczki cyfrowej.</span><span lang="en">We write the book and design the poster and maps; the family reads a draft and suggests corrections. After printing we meet for the premiere evening. Archive replies that arrive later are added to the digital folder.</span></p><div class="wf-g"><div><h4><span lang="pl">Co powstaje</span><span lang="en">What you get</span></h4><ul class="chips"><li><span lang="pl">księga</span><span lang="en">book</span></li><li><span lang="pl">plakat</span><span lang="en">poster</span></li><li><span lang="pl">mapy</span><span lang="en">maps</span></li><li><span lang="pl">rejestr aktów</span><span lang="en">register</span></li><li><span lang="pl">eksport drzewa</span><span lang="en">tree export</span></li></ul></div><div><h4><span lang="pl">Czego potrzebujemy od Was</span><span lang="en">What we need from you</span></h4><p class="need"><span lang="pl">Lektura szkicu i decyzja, kto dostaje egzemplarze.</span><span lang="en">Reading the draft and deciding who gets copies.</span></p></div></div></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="zrodla" class="srcs" aria-labelledby="h-srcs">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-srcs"><span lang="pl">Gdzie szukamy</span><span lang="en">Where we search</span></h2>
+      <p><span lang="pl">Poza aktami parafialnymi korzystamy z wielu innych rodzajów dokumentów, w Polsce i za granicą. Dobieramy je do historii konkretnej rodziny, więc nie każda kwerenda obejmuje wszystko poniżej.</span><span lang="en">Beyond parish records we use many other kinds of documents, in Poland and abroad. We choose them to fit each family's story, so not every search covers everything below.</span></p>
+    </div>
+    <div class="sgrid"><div class="sg"><h3><span lang="pl">Metryki i stan cywilny</span><span lang="en">Vital records</span></h3><ul><li><span lang="pl">księgi parafialne katolickie, ewangelickie, prawosławne i greckokatolickie</span><span lang="en">Catholic, Lutheran, Orthodox and Greek Catholic parish books</span></li><li><span lang="pl">metryki gmin żydowskich</span><span lang="en">Jewish community registers</span></li><li><span lang="pl">duplikaty ksiąg i alegaty, czyli załączniki do aktów ślubu</span><span lang="en">duplicate registers and marriage supplements</span></li><li><span lang="pl">akta stanu cywilnego w Niemczech, Austrii i dawnych Prusach</span><span lang="en">civil registers in Germany, Austria and former Prussia</span></li></ul></div><div class="sg"><h3><span lang="pl">Ludzie, ziemia i majątek</span><span lang="en">People, land and property</span></h3><ul><li><span lang="pl">księgi ludności, meldunki i rewizje dusz</span><span lang="en">population and residence registers, Russian soul revisions</span></li><li><span lang="pl">akta uwłaszczeniowe, hipoteczne i notarialne</span><span lang="en">emancipation, mortgage and notarial records</span></li><li><span lang="pl">katastry i dawne mapy wsi</span><span lang="en">cadastres and old village maps</span></li><li><span lang="pl">akta sądowe: spadki, spory, sprawy karne</span><span lang="en">court files: inheritance, disputes, criminal cases</span></li></ul></div><div class="sg"><h3><span lang="pl">Wojsko i wojny</span><span lang="en">Military and war</span></h3><ul><li><span lang="pl">listy strat armii zaborczych z I wojny światowej</span><span lang="en">World War I casualty lists of the partitioning armies</span></li><li><span lang="pl">akta żołnierzy Wojska Polskiego i Polskich Sił Zbrojnych na Zachodzie</span><span lang="en">service files of Polish Army and Polish Forces in the West soldiers</span></li><li><span lang="pl">kartoteki jeńców, więźniów obozów i robotników przymusowych</span><span lang="en">records of POWs, camp prisoners and forced labourers</span></li><li><span lang="pl">akta deportacji na Wschód i represji powojennych</span><span lang="en">records of deportations to the East and post-war repression</span></li></ul></div><div class="sg"><h3><span lang="pl">Emigracja</span><span lang="en">Emigration</span></h3><ul><li><span lang="pl">listy pasażerów portów w Europie i obu Amerykach</span><span lang="en">passenger lists of European and American ports</span></li><li><span lang="pl">spisy ludności, karty poborowe i naturalizacje w USA i Kanadzie</span><span lang="en">censuses, draft cards and naturalisations in the US and Canada</span></li><li><span lang="pl">parafie, cmentarze i prasa Polonii</span><span lang="en">diaspora parishes, cemeteries and press</span></li><li><span lang="pl">obozy dla przesiedleńców po 1945 roku</span><span lang="en">displaced persons camps after 1945</span></li><li><span lang="pl">ślady w Brazylii, Argentynie, Francji, Belgii, Wielkiej Brytanii i Australii</span><span lang="en">traces in Brazil, Argentina, France, Belgium, the UK and Australia</span></li></ul></div><div class="sg"><h3><span lang="pl">Prasa i druki</span><span lang="en">Newspapers and print</span></h3><ul><li><span lang="pl">gazety lokalne i regionalne</span><span lang="en">local and regional newspapers</span></li><li><span lang="pl">obwieszczenia sądowe i dzienniki urzędowe</span><span lang="en">court notices and official gazettes</span></li><li><span lang="pl">nekrologi i klepsydry</span><span lang="en">obituaries and death notices</span></li><li><span lang="pl">księgi adresowe, kalendarze i książki telefoniczne</span><span lang="en">directories, almanacs and phone books</span></li></ul></div><div class="sg"><h3><span lang="pl">Szkoła, praca, wspólnota</span><span lang="en">School, work, community</span></h3><ul><li><span lang="pl">kroniki szkół, parafii i straży pożarnych</span><span lang="en">school, parish and fire brigade chronicles</span></li><li><span lang="pl">księgi uczniów i świadectwa</span><span lang="en">pupil registers and school reports</span></li><li><span lang="pl">akta cechów, zakładów pracy, kolei i poczty</span><span lang="en">guild, workplace, railway and postal records</span></li><li><span lang="pl">księgi pamięci miejscowości i gmin</span><span lang="en">memorial books of towns and communities</span></li></ul></div><div class="sg"><h3><span lang="pl">Kresy i dawne ziemie wschodnie</span><span lang="en">Former eastern lands</span></h3><ul><li><span lang="pl">akta przechowywane w archiwach Litwy, Białorusi i Ukrainy</span><span lang="en">records held in Lithuanian, Belarusian and Ukrainian archives</span></li><li><span lang="pl">księgi zabużańskie przekazane do Polski</span><span lang="en">registers transferred to Poland from beyond the Bug river</span></li><li><span lang="pl">akta przesiedleń z lat 1944-1946</span><span lang="en">resettlement files from 1944-1946</span></li></ul></div><div class="sg"><h3><span lang="pl">Rody szlacheckie</span><span lang="en">Noble families</span></h3><ul><li><span lang="pl">herbarze i akta legitymacji szlachectwa</span><span lang="en">armorials and nobility proofs</span></li><li><span lang="pl">księgi grodzkie i ziemskie</span><span lang="en">castle and land court books</span></li></ul></div><div class="sg"><h3><span lang="pl">Pamięć rodzinna i miejsca</span><span lang="en">Family memory and places</span></h3><ul><li><span lang="pl">stare zdjęcia, datowane po zakładzie fotograficznym</span><span lang="en">old photographs, dated by the photographer's studio</span></li><li><span lang="pl">listy, pamiętniki i dokumenty z domu</span><span lang="en">letters, diaries and home documents</span></li><li><span lang="pl">nagrobki i inskrypcje</span><span lang="en">gravestones and inscriptions</span></li><li><span lang="pl">rozmowy z najstarszymi w rodzinie i we wsi</span><span lang="en">conversations with the eldest in the family and the village</span></li></ul></div></div>
+    <p class="snote"><span lang="pl">Część archiwów za wschodnią granicą jest dziś trudno dostępna. Jeśli kwerenda tam nie przejdzie, mówimy to od razu na etapie rozpoznania.</span><span lang="en">Some archives east of Poland are hard to reach today. If a search there is not possible, we say so at the scoping stage.</span></p>
+  </div>
+</section>
+
+<section id="pakiety" class="pk" aria-labelledby="h-pk">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-pk"><span lang="pl">Pakiety</span><span lang="en">Packages</span></h2>
+      <p><span lang="pl">Ceny zawierają opłaty archiwalne, druk i wysyłkę szkatułki w Polsce. Zakres ostatecznie potwierdzamy po rozpoznaniu.</span><span lang="en">Prices include archive fees, printing and shipping of the box within Poland. We confirm the final scope after the scoping check.</span></p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3><span lang="pl">List z przeszłości</span><span lang="en">A Letter from the Past</span></h3>
+        <div class="for"><span lang="pl">Jedna linia rodu, na początek</span><span lang="en">One family line, to begin with</span></div>
+        <div class="price num"><span lang="pl">3 900 zł</span><span lang="en">3 900 PLN</span></div>
+        <div class="time"><span lang="pl">6-8 tygodni</span><span lang="en">6-8 weeks</span></div>
+        <ul>
+          <li><span lang="pl">1 linia, 4-5 pokoleń wstecz</span><span lang="en">1 line, 4-5 generations back</span></li>
+          <li><span lang="pl">Raport PDF z odczytami i źródłami</span><span lang="en">PDF report with readings and sources</span></li>
+          <li><span lang="pl">Drzewo cyfrowe (GEDCOM, MyHeritage)</span><span lang="en">Digital tree (GEDCOM, MyHeritage)</span></li>
+          <li><span lang="pl">Voucher na prezent</span><span lang="en">Gift voucher</span></li>
+        </ul>
+        <a class="btn ghost" href="#kontakt" data-pkg="list"><span lang="pl">Zapytaj o ten pakiet</span><span lang="en">Ask about this one</span></a>
+      </div>
+      <div class="plan main">
+        <h3><span lang="pl">Saga rodu</span><span lang="en">The Family Saga</span></h3>
+        <div class="for"><span lang="pl">Pełny prezent: cztery linie, księga i premiera</span><span lang="en">The full gift: four lines, the book and the premiere</span></div>
+        <div class="price num"><span lang="pl">14 900 zł</span><span lang="en">14 900 PLN</span></div>
+        <div class="time"><span lang="pl">3-5 miesięcy</span><span lang="en">3-5 months</span></div>
+        <ul>
+          <li><span lang="pl">4 linie, w miarę źródeł do ok. 1800 roku</span><span lang="en">4 lines, back to about 1800 where records survive</span></li>
+          <li><span lang="pl">Szkatułka z pierwszym aktem</span><span lang="en">Gift box with the first record</span></li>
+          <li><span lang="pl">Księga rodu w płótnie, 2 egzemplarze</span><span lang="en">Cloth-bound family book, 2 copies</span></li>
+          <li><span lang="pl">Plakat drzewa i mapa miejsc</span><span lang="en">Tree poster and map of places</span></li>
+          <li><span lang="pl">Skany aktów i teczka cyfrowa</span><span lang="en">Record scans and digital folder</span></li>
+        </ul>
+        <a class="btn" href="#kontakt" data-pkg="saga"><span lang="pl">Umów rozmowę</span><span lang="en">Book a call</span></a>
+      </div>
+      <div class="plan">
+        <h3><span lang="pl">Dziedzictwo</span><span lang="en">Heritage</span></h3>
+        <div class="for"><span lang="pl">Saga i podróż śladami przodków</span><span lang="en">The Saga plus a journey to the places</span></div>
+        <div class="price num"><small><span lang="pl">od</span><span lang="en">from</span></small><span lang="pl">35 000 zł</span><span lang="en">35 000 PLN</span></div>
+        <div class="time"><span lang="pl">od 6 miesięcy</span><span lang="en">6 months or more</span></div>
+        <ul>
+          <li><span lang="pl">Wszystko z pakietu Saga</span><span lang="en">Everything in the Saga</span></li>
+          <li><span lang="pl">Kwerendy na miejscu w archiwach</span><span lang="en">On-site archive research</span></li>
+          <li><span lang="pl">Nagrany wywiad z najstarszym członkiem rodziny</span><span lang="en">Recorded interview with the eldest relative</span></li>
+          <li><span lang="pl">Dzień w parafii przodków z przewodnikiem</span><span lang="en">A guided day in the ancestors' parish</span></li>
+          <li><span lang="pl">Egzemplarze dla całej rodziny, PL i EN</span><span lang="en">Copies for the whole family, Polish and English</span></li>
+        </ul>
+        <a class="btn ghost" href="#kontakt" data-pkg="dziedzictwo"><span lang="pl">Porozmawiajmy</span><span lang="en">Let's talk</span></a>
+      </div>
+    </div>
+    <p class="fine"><span lang="pl">Płatność w dwóch częściach: 30% przy zamówieniu, reszta po rozpoznaniu, gdy wiemy, co przetrwało w archiwach. Jeśli rozpoznanie pokaże, że zakresu nie da się zrealizować, proponujemy mniejszy pakiet albo zwracamy różnicę.</span><span lang="en">Payment in two parts: 30% on order, the rest after the scoping check, once we know what survived in the archives. If scoping shows the scope can't be delivered, we offer a smaller package or refund the difference.</span></p>
+  </div>
+</section>
+
+<section id="metoda" aria-labelledby="h-method">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-method"><span lang="pl">Metoda i uczciwe zasady</span><span lang="en">Method and fair rules</span></h2>
+      <p><span lang="pl">W genealogii częste są zbieżne nazwiska, spalone księgi i rodzinne legendy. Dlatego pracujemy według stałych reguł.</span><span lang="en">Genealogy often involves matching surnames, burnt books and family legends. So we work by fixed rules.</span></p>
+    </div>
+    <div class="rules">
+      <div class="rule"><h3><span lang="pl">Każdy fakt ze źródłem</span><span lang="en">Every fact sourced</span></h3><p><span lang="pl">Archiwum, zespół, rok i numer aktu. Każdą informację w księdze da się sprawdzić samodzielnie.</span><span lang="en">Archive, fond, year and record number. Anything in the book can be checked independently.</span></p></div>
+      <div class="rule"><h3><span lang="pl">Pewność nazwana wprost</span><span lang="en">Confidence stated openly</span></h3><p><span lang="pl">Każde ustalenie ma jedną z czterech etykiet pewności.</span><span lang="en">Every finding carries one of four confidence labels.</span></p>
+        <div class="scale"><span class="lv p"><span lang="pl">pewne</span><span lang="en">proven</span></span><span class="lv a"><span lang="pl">prawie pewne</span><span lang="en">almost certain</span></span><span class="lv n"><span lang="pl">prawdopodobne</span><span lang="en">probable</span></span><span class="lv h"><span lang="pl">hipoteza</span><span lang="en">hypothesis</span></span></div></div>
+      <div class="rule"><h3><span lang="pl">Rozpoznanie przed płatnością</span><span lang="en">Scoping before full payment</span></h3><p><span lang="pl">W pierwszych tygodniach sprawdzamy, które księgi przetrwały. Jeśli wojna lub pożar przerwały ślad, mówimy o tym od razu, na etapie rozpoznania.</span><span lang="en">In the first weeks we check which books survived. If war or fire broke the trail, we tell you straight away, at the scoping stage.</span></p></div>
+      <div class="rule"><h3><span lang="pl">Prywatność żyjących</span><span lang="en">Privacy of the living</span></h3><p><span lang="pl">Żyjących opisujemy tylko za ich zgodą. Młodsze akty wydaje USC wyłącznie rodzinie, dlatego obdarowany podpisuje proste pełnomocnictwo.</span><span lang="en">Living people appear only with their consent. Polish registry offices release recent records only to family, so the recipient signs a simple power of attorney.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<div class="cap-band">
+  <div class="wrap">
+    <div class="big num">12</div>
+    <p><span lang="pl"><b>Tyle rodzin przyjmujemy w roku.</b> Każdą księgę przez cały czas prowadzi ta sama osoba. Na Gwiazdkę szkatułkę wysyłamy przy zamówieniach do 30 listopada; później wręczasz voucher cyfrowy, a szkatułka dochodzi po świętach.</span><span lang="en"><b>That is how many families we take on each year.</b> The same person runs each book throughout. For Christmas, boxes ship for orders placed by 30 November; after that you give a digital voucher and the box follows after the holidays.</span></p>
+    <a class="btn ghost" href="#kontakt"><span lang="pl">Zarezerwuj miejsce</span><span lang="en">Reserve a place</span></a>
+  </div>
+</div>
+
+<section id="pytania" class="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <h2 id="h-faq"><span lang="pl">Pytania</span><span lang="en">Questions</span></h2>
+    <div>
+      <details><summary><span lang="pl">Co, jeśli prawie nic nie wiemy o dziadkach?</span><span lang="en">What if we know almost nothing about the grandparents?</span></summary><p><span lang="pl">Wystarczy jedno imię i przybliżone miejsce. Resztę ustalamy z aktów i z rozmów z rodziną. Wtedy pierwsze znalezisko dosyłamy około trzech tygodni po wręczeniu.</span><span lang="en">One name and a rough place are enough. We work out the rest from records and family conversations. In that case the first find follows about three weeks after the giving.</span></p></details>
+      <details><summary><span lang="pl">Co, jeśli księgi nie przetrwały?</span><span lang="en">What if the books did not survive?</span></summary><p><span lang="pl">Sprawdzamy to na etapie rozpoznania, zanim pobierzemy pełną płatność. Szukamy wtedy w duplikatach, archiwach diecezjalnych, księgach ludności i prasie. Jeśli zakresu nie da się zrealizować, proponujemy mniejszy pakiet albo zwracamy różnicę.</span><span lang="en">We check this during scoping, before full payment. We then search duplicates, diocesan archives, population registers and old newspapers. If the scope cannot be delivered, we offer a smaller package or refund the difference.</span></p></details>
+      <details><summary><span lang="pl">Czy obdarowany musi coś robić?</span><span lang="en">Does the recipient need to do anything?</span></summary><p><span lang="pl">Wypełnić kwestionariusz, odbyć z nami jedną albo dwie rozmowy i podpisać pełnomocnictwo do urzędu stanu cywilnego. Resztę robimy my.</span><span lang="en">Fill in the questionnaire, have one or two calls with us and sign a power of attorney for the registry office. We do the rest.</span></p></details>
+      <details><summary><span lang="pl">Czy pracujecie dla rodzin za granicą?</span><span lang="en">Do you work for families abroad?</span></summary><p><span lang="pl">Tak. Cały proces, księga i teczka cyfrowa mogą być po angielsku, a szkatułkę wysyłamy za granicę.</span><span lang="en">Yes. The whole process, the book and the digital folder can be in English, and we ship the box abroad.</span></p></details>
+      <details><summary><span lang="pl">Czy korzystacie ze sztucznej inteligencji?</span><span lang="en">Do you use artificial intelligence?</span></summary><p><span lang="pl">Tak, jako narzędzia do odczytu i porządkowania tysięcy wpisów. Każdy odczyt sprawdza człowiek, a fakt bez aktu nie trafia do księgi.</span><span lang="en">Yes, as a tool for reading and sorting thousands of entries. A person checks every reading, and no fact goes into the book without a record behind it.</span></p></details>
+      <details><summary><span lang="pl">Ile trwa przygotowanie szkatułki?</span><span lang="en">How long does the gift box take?</span></summary><p><span lang="pl">Około dwóch tygodni od rozmowy, jeśli znamy dane dziadków. W pilnych przypadkach wręczasz voucher cyfrowy, a szkatułka dochodzi później.</span><span lang="en">About two weeks from the call if we know the grandparents' details. If time is short, you give a digital voucher and the box follows.</span></p></details>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <div class="intro">
+      <h2 id="h-contact"><span lang="pl">Umów rozmowę</span><span lang="en">Book a call</span></h2>
+      <p><span lang="pl">Napisz kilka zdań o rodzinie i okazji. Odezwiemy się w ciągu dwóch dni roboczych, żeby umówić 30-minutową rozmowę. Rozmowa nic nie kosztuje i do niczego nie zobowiązuje.</span><span lang="en">Write a few lines about the family and the occasion. We'll reply within two working days to set up a 30-minute call. The call is free and commits you to nothing.</span></p>
+      <ul>
+        <li><b><span lang="pl">Kupujesz na prezent?</span><span lang="en">Buying a gift?</span></b> <span lang="pl">Obdarowany o niczym się nie dowie, dopóki nie wręczysz szkatułki.</span><span lang="en">The recipient won't hear a thing until you give them the box.</span></li>
+        <li><b><span lang="pl">Rodzina za granicą?</span><span lang="en">Family abroad?</span></b> <span lang="pl">Rozmawiamy po polsku i po angielsku.</span><span lang="en">We speak Polish and English.</span></li>
+      </ul>
+    </div>
+    <form name="rozmowa" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="form" novalidate>
+      <input type="hidden" name="form-name" value="rozmowa">
+      <input type="hidden" name="jezyk" id="f-lang" value="pl">
+      <p class="hp"><label>Nie wypełniaj <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="f"><label for="f-name"><span lang="pl">Imię i nazwisko</span><span lang="en">Full name</span></label><input id="f-name" name="imie" autocomplete="name" required></div>
+      <div class="f"><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+      <div class="f"><label for="f-tel"><span lang="pl">Telefon</span><span lang="en">Phone</span> <span class="opt"><span lang="pl">(opcjonalnie)</span><span lang="en">(optional)</span></span></label><input id="f-tel" name="telefon" type="tel" autocomplete="tel"></div>
+      <div class="f"><label for="f-occ"><span lang="pl">Okazja</span><span lang="en">Occasion</span></label>
+        <select id="f-occ" name="okazja">
+          <option value="urodziny" data-pl="Urodziny" data-en="Birthday">Urodziny</option>
+          <option value="rocznica" data-pl="Rocznica ślubu" data-en="Wedding anniversary">Rocznica ślubu</option>
+          <option value="gwiazdka" data-pl="Gwiazdka" data-en="Christmas">Gwiazdka</option>
+          <option value="dla-siebie" data-pl="Dla siebie" data-en="For myself">Dla siebie</option>
+          <option value="inna" data-pl="Inna" data-en="Other">Inna</option>
+        </select></div>
+      <div class="f"><label for="f-pkg"><span lang="pl">Pakiet</span><span lang="en">Package</span></label>
+        <select id="f-pkg" name="pakiet">
+          <option value="nie-wiem" data-pl="Jeszcze nie wiem" data-en="Not sure yet">Jeszcze nie wiem</option>
+          <option value="list" data-pl="List z przeszłości" data-en="A Letter from the Past">List z przeszłości</option>
+          <option value="saga" data-pl="Saga rodu" data-en="The Family Saga">Saga rodu</option>
+          <option value="dziedzictwo" data-pl="Dziedzictwo" data-en="Heritage">Dziedzictwo</option>
+        </select></div>
+      <div class="f"><label for="f-date"><span lang="pl">Data wręczenia</span><span lang="en">Date of giving</span> <span class="opt"><span lang="pl">(jeśli znasz)</span><span lang="en">(if known)</span></span></label><input id="f-date" name="data_wreczenia" type="date"></div>
+      <div class="f full"><label for="f-msg"><span lang="pl">Kilka słów o rodzinie</span><span lang="en">A few words about the family</span></label><textarea id="f-msg" name="wiadomosc" data-pl="Np. dziadkowie ze strony mamy pochodzili spod Włocławka, babcia urodzona ok. 1930..." data-en="E.g. my mother's grandparents came from near Włocławek, grandmother born around 1930..." placeholder="Np. dziadkowie ze strony mamy pochodzili spod Włocławka, babcia urodzona ok. 1930..."></textarea></div>
+      <label class="chk"><input type="checkbox" name="zgoda" id="f-ok" required value="tak"><span><span lang="pl">Zgadzam się na kontakt w sprawie tego zapytania. Dane służą wyłącznie do odpowiedzi. <a href="#prywatnosc">Informacja o prywatności</a></span><span lang="en">I agree to be contacted about this enquiry. The details are used only to reply. <a href="#prywatnosc">Privacy notice</a></span></span></label>
+      <div class="send">
+        <button class="btn" type="submit" id="f-send"><span lang="pl">Wyślij</span><span lang="en">Send</span></button>
+        <span class="msg" id="f-msg-out" role="status" aria-live="polite"></span>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="logo"><span lang="pl">Pracownia Rodowa</span><span lang="en">Stemma House</span></span>
+    <span><span lang="pl">Badania genealogiczne w polskich archiwach.</span><span lang="en">Genealogy research in Polish archives.</span></span>
+    <span class="todo">E-mail: DO UZUPEŁNIENIA</span>
+    <span>© 2026</span>
+  </div>
+  <div class="wrap priv" id="prywatnosc">
+    <h2><span lang="pl">Informacja o prywatności</span><span lang="en">Privacy notice</span></h2>
+    <p><span lang="pl">Administratorem danych z formularza jest </span><span lang="en">The controller of the data from the form is </span><span class="todo">DO UZUPEŁNIENIA: imię i nazwisko lub firma, adres, e-mail</span>.</p>
+    <p><span lang="pl">Dane (imię, e-mail, telefon, treść wiadomości) przetwarzamy, aby odpowiedzieć na zapytanie i przygotować ofertę na Twoje żądanie (art. 6 ust. 1 lit. b RODO) oraz na podstawie Twojej zgody na kontakt (art. 6 ust. 1 lit. a RODO). Zgodę możesz wycofać w każdej chwili, bez wpływu na wcześniejsze przetwarzanie. Dane usuwamy, jeśli w ciągu 12 miesięcy nie dojdzie do współpracy.</span><span lang="en">We process the details (name, e-mail, phone, message) to answer your enquiry and prepare an offer at your request (Art. 6(1)(b) GDPR) and on the basis of your consent to be contacted (Art. 6(1)(a) GDPR). You may withdraw consent at any time without affecting earlier processing. We delete the data if no engagement follows within 12 months.</span></p>
+    <p><span lang="pl">Formularz obsługuje dostawca hostingu strony, Netlify, Inc. z siedzibą w USA, który przekazuje zgłoszenie na naszą skrzynkę. Przekazanie danych do USA odbywa się </span><span lang="en">The form is handled by the site's hosting provider, Netlify, Inc., based in the USA, which forwards the enquiry to our inbox. The transfer to the USA takes place </span><span class="todo">DO POTWIERDZENIA: podstawa transferu wg umowy powierzenia Netlify</span>. <span lang="pl">Strona ładuje kroje pisma z serwerów Google Fonts, więc Twój adres IP trafia do Google.</span><span lang="en">The site loads typefaces from Google Fonts servers, so your IP address reaches Google.</span></p>
+    <p><span lang="pl">Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przeniesienia, prawo sprzeciwu oraz prawo wniesienia skargi do Prezesa UODO.</span><span lang="en">You have the right of access, rectification, erasure, restriction of processing and portability, the right to object and the right to lodge a complaint with the Polish supervisory authority (Prezes UODO).</span></p>
+  </div>
+</footer>
+
+<script>
+{
+  const root=document.documentElement;
+  const T={
+    pl:{need:"Uzupełnij zaznaczone pola.",sending:"Wysyłam...",ok:"Dziękujemy. Odezwiemy się w ciągu dwóch dni roboczych.",fail:"Nie udało się wysłać. Spróbuj ponownie za chwilę.",title:"Pracownia Rodowa - historia rodziny jako prezent"},
+    en:{need:"Please complete the marked fields.",sending:"Sending...",ok:"Thank you. We'll be in touch within two working days.",fail:"Sending failed. Please try again in a moment.",title:"Stemma House - your family history as a gift"}
+  };
+  let lang="pl";
+  const setLang=l=>{
+    lang=l;root.lang=l;document.title=T[l].title;
+    document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.set===l));
+    document.querySelectorAll("[data-pl][data-en]").forEach(el=>{
+      const v=el.dataset[l];
+      if(el.tagName==="OPTION")el.textContent=v;else el.placeholder=v;
+    });
+    document.getElementById("f-lang").value=l;
+    try{localStorage.setItem("pr-lang",l)}catch(e){}
+  };
+  document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.set)));
+  let saved=null;try{saved=localStorage.getItem("pr-lang")}catch(e){}
+  const host=location.hostname;
+  const byHost=/stemmahouse/.test(host)?"en":/pracowniarodowa/.test(host)?"pl":null;
+  const pick=saved||byHost||((navigator.language||"pl").toLowerCase().startsWith("pl")?"pl":"en");
+  setLang(pick);
+
+  const tabs=[...document.querySelectorAll('.cases [role=tab]')];
+  const show=b=>{tabs.forEach(x=>{const on=x===b;x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute("aria-controls")).hidden=!on})};
+  tabs.forEach((b,i)=>{b.addEventListener("click",()=>show(b));b.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const n=tabs[(i+(e.key==="ArrowRight"?1:tabs.length-1))%tabs.length];show(n);n.focus();e.preventDefault()}})});
+  const lb=document.getElementById("lb"),lbi=lb.querySelector("img"),lbc=lb.querySelector(".lb-c");
+  document.querySelectorAll(".th[data-full]").forEach(b=>b.addEventListener("click",()=>{lbi.src=b.dataset.full;lbc.innerHTML=b.querySelector(".cap").innerHTML;try{lb.showModal()}catch(e){lb.setAttribute("open","")}}));
+  lb.querySelector(".lb-x").addEventListener("click",()=>lb.close());
+  lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+  const pkg=document.getElementById("f-pkg");
+  document.querySelectorAll("[data-pkg]").forEach(a=>a.addEventListener("click",()=>{pkg.value=a.dataset.pkg}));
+
+  const form=document.getElementById("form"),out=document.getElementById("f-msg-out"),send=document.getElementById("f-send");
+  form.addEventListener("submit",async e=>{
+    e.preventDefault();
+    let bad=null;
+    form.querySelectorAll("[required]").forEach(el=>{
+      const ok=el.type==="checkbox"?el.checked:el.checkValidity()&&el.value.trim()!=="";
+      el.setAttribute("aria-invalid",!ok);
+      if(!ok&&!bad)bad=el;
+    });
+    if(bad){out.className="msg err";out.textContent=T[lang].need;bad.focus();return}
+    if(!/netlify|pracowniarodowa|stemmahouse/.test(location.hostname)){out.className="msg";out.textContent=lang==="pl"?"To makieta strony: formularz zacznie wysyłać zgłoszenia po wdrożeniu.":"This is a mock-up: the form will send enquiries once the site goes live.";return}
+    send.disabled=true;out.className="msg";out.textContent=T[lang].sending;
+    try{
+      const r=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(form)).toString()});
+      if(!r.ok)throw new Error(r.status);
+      const done=document.createElement("div");done.className="done";
+      const h=document.createElement("h3");h.textContent=lang==="pl"?"Wiadomość wysłana":"Message sent";
+      const p=document.createElement("p");p.textContent=T[lang].ok;
+      done.append(h,p);form.replaceChildren(done);
+    }catch(err){out.className="msg err";out.textContent=T[lang].fail;send.disabled=false}
+  });
+  form.addEventListener("input",e=>{if(e.target.getAttribute("aria-invalid")==="true")e.target.removeAttribute("aria-invalid")});
+}
+</script>
+</body>
+</html>
